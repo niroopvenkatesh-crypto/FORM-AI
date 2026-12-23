@@ -1,22 +1,27 @@
 name: FORM checks
+
 on: [push, pull_request]
+
 permissions:
   contents: read
+
 jobs:
   verify:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
+
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-node@v6
         with:
           node-version: 24
           cache: npm
+
       - run: npm ci
       - run: npm run lint
       - run: npm run format:check
       - run: npm test
       - run: npm run evaluate
       - run: npm run test:load
-      - run: npx playwright install --with-deps chromium
-      - run: CHROME_PATH=$(node -p "require('playwright').chromium.executablePath()") npm run test:ui
+      - run: npm run test:ui
