@@ -1,0 +1,62 @@
+<!doctype html>
+<!-- # Admin — FORM AI -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Admin · FORM</title>
+    <link rel="stylesheet" href="/admin.css">
+    <script defer src="/admin.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="/index.html"><b>F</b> FORM<span>.</span></a>
+        <a href="/index.html">← My dashboard</a>
+        <button id="logout">Sign out</button>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="bar heading">
+        <div>
+          <small>ADMINISTRATION</small>
+          <h1>Platform overview</h1>
+        </div>
+        <button id="refresh">↻ Refresh</button>
+      </div>
+      <p id="message" role="status">Loading platform data…</p>
+
+      <!-- # Admin statistics -->
+      <section id="stats" aria-label="Platform statistics"></section>
+      <section class="panel">
+        <nav aria-label="Manage FORM">
+          <button data-tab="users" aria-pressed="true">Members</button>
+          <button data-tab="workouts" aria-pressed="false">Quick Log</button>
+          <button data-tab="imported" aria-pressed="false">Dataset</button>
+        </nav>
+        <div class="bar tools">
+          <div>
+            <h2 id="title"></h2>
+            <p id="help"></p>
+          </div>
+          <input type="search" id="search" aria-label="Search this list" placeholder="Search name or email">
+        </div>
+
+        <!-- # Admin search results -->
+        <div id="list"></div>
+      </section>
+    </main>
+
+    <!-- # Confirm an admin action -->
+    <dialog aria-labelledby="confirm-title">
+      <form method="dialog">
+        <h2 id="confirm-title">Confirm change</h2>
+        <p id="detail"></p>
+        <div class="bar">
+          <button value="cancel" autofocus>Cancel</button>
+          <button value="ok" id="confirm">Confirm</button>
+        </div>
+      </form>
+    </dialog>
+  </body>
+</html>

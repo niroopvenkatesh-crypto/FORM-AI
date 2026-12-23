@@ -1,0 +1,118 @@
+{
+  "ranking": {
+    "development": {
+      "logistic": 0.2,
+      "forest": 0.21,
+      "boost": 0.2125,
+      "knn": 0.195,
+      "ensemble": 0.2075
+    },
+    "selected": "boost",
+    "precision5": {
+      "logistic": [
+        0.176,
+        0.52468,
+        0.33984
+      ],
+      "forest": [
+        0.18933,
+        0.62857,
+        0.34878
+      ],
+      "boost": [
+        0.20267,
+        0.64675,
+        0.34634
+      ],
+      "knn": [
+        0.15733,
+        0.59481,
+        0.28862
+      ],
+      "ensemble": [
+        0.18133,
+        0.61039,
+        0.3439
+      ],
+      "previous": [
+        0.16,
+        0.56623,
+        0.32114
+      ]
+    },
+    "boostFolds": [
+      120,
+      180,
+      240
+    ],
+    "boostParams": {
+      "max_depth": 2,
+      "learning_rate": 0.09,
+      "min_child_weight": 5,
+      "n_estimators": 80,
+      "colsample_bytree": 0.75,
+      "subsample": 0.85
+    },
+    "boostDevelopmentMean": 0.23556,
+    "developmentProtocol": "Legacy single split, including Step 11 boost. See robustDevelopmentScore for Step 13.",
+    "robustDevelopmentScore": 0.22778,
+    "foldPrecision": [
+      0.23,
+      0.25666666666666665,
+      0.22
+    ],
+    "seeds": [
+      41,
+      42,
+      43,
+      44,
+      45
+    ]
+  },
+  "fatigue": {
+    "rows": 904,
+    "train": 722,
+    "test": 182,
+    "selected": "forest",
+    "threshold": 0.5750000000000002,
+    "development": {
+      "logistic": [
+        0.5,
+        0.8000000000000003
+      ],
+      "forest": [
+        0.5008745455792578,
+        0.5750000000000002
+      ],
+      "boost": [
+        0.5,
+        0.8000000000000003
+      ],
+      "knn": [
+        0.5016633513958433,
+        0.5750000000000002
+      ],
+      "ensemble": [
+        0.5,
+        0.8000000000000003
+      ]
+    },
+    "balancedAccuracy": {
+      "logistic": 0.5245607284853149,
+      "forest": 0.5,
+      "boost": 0.5,
+      "knn": 0.5096832114915993,
+      "ensemble": 0.5
+    },
+    "matrix": [
+      [
+        113,
+        0
+      ],
+      [
+        69,
+        0
+      ]
+    ]
+  }
+}

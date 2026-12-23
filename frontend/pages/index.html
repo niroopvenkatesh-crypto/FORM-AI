@@ -1,0 +1,625 @@
+<!doctype html>
+<!-- # Dashboard — FORM AI -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111312">
+    <title>FORM — Fitness, with intention</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+
+    <!-- # Sidebar navigation -->
+    <aside class="sidebar">
+      <a class="brand" href="#overview"><span class="brand-mark">F</span><span>FORM<span class="brand-dot">.</span></span></a>
+      <div class="side-label">WORKSPACE</div>
+      <nav>
+        <a class="nav-link active" data-title="Overview" href="#overview"><span>◫</span> Overview</a>
+        <a class="nav-link" data-title="Workouts" href="#workouts"><span>⌁</span> Workouts</a>
+        <a class="nav-link" data-title="Progress" href="#progress"><span>◷</span> Progress</a>
+        <a class="nav-link" data-title="Meal planner" href="#meals"><span>♨</span> Meal planner</a>
+        <a class="nav-link" data-title="Rep predictor" href="#predictor"><span>✦</span> Rep predictor</a>
+        <a class="nav-link" data-title="Library" href="#library"><span>▥</span> Library</a>
+      </nav>
+      <div class="side-bottom">
+        <div class="profile">
+          <div class="avatar" id="profile-avatar">A</div>
+          <div>
+            <b id="profile-name">Loading…</b>
+            <small id="profile-email">Personal workspace</small>
+          </div>
+          <button class="logout-btn" id="logout" aria-label="Sign out" title="Sign out">↪</button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- # Dashboard -->
+    <main class="main" id="overview">
+      <header class="topbar">
+        <div class="breadcrumb" id="page-name">Overview</div>
+        <button class="filter" id="security-open" type="button">Account</button>
+        <span class="today" id="today"></span>
+      </header>
+      <!-- # Overview — two direct links to today's saved plans -->
+      <section data-page="overview" class="today-panel">
+        <h1>Today’s plan</h1>
+        <div class="today-links">
+          <a href="#workouts">
+            <span>Workout</span>
+            <strong id="today-workout">Plan your workout</strong>
+            <span class="go">Open workouts →</span>
+          </a>
+          <a href="#meals">
+            <span>Meals</span>
+            <strong id="today-meals">Plan your meals</strong>
+            <span class="go">View meals →</span>
+          </a>
+        </div>
+        <div class="week-heading"><h2>This week</h2><a href="#progress">View progress →</a></div>
+      </section>
+
+      <!-- # First visit — fitness profile setup -->
+      <dialog id="welcome-profile" class="personal-block" aria-labelledby="intro-title">
+        <div class="intro-brand">FORM   /   PROFILE SETUP</div>
+        <h2 id="intro-title">Let’s get to know you.</h2>
+        <p>Set your starting point. You can edit these answers in Fitness profile anytime.</p>
+        <div id="intro-fields"></div>
+        <p id="intro-error" role="alert"></p>
+        <button type="button" id="later-profile">Set up later</button>
+      </dialog>
+
+      <section data-page="overview" class="stats-grid" aria-label="Weekly summary">
+        <article class="stat-card">
+          <div class="stat-head">
+            <span>SESSIONS</span>
+            <span class="stat-icon">◷</span>
+          </div>
+          <div class="stat-value">
+            <strong id="sessions-stat">0</strong>
+            <span class="stat-unit">sessions</span>
+          </div>
+        </article>
+        <article class="stat-card">
+          <div class="stat-head">
+            <span>EST. CALORIES BURNED</span>
+            <span class="stat-icon">♨</span>
+          </div>
+          <div class="stat-value">
+            <strong id="calories-stat">0</strong>
+            <span class="stat-unit">kcal</span>
+          </div>
+        </article>
+        <article class="stat-card">
+          <div class="stat-head">
+            <span>WORKOUT MINUTES</span>
+            <span class="stat-icon">◴</span>
+          </div>
+          <div class="stat-value">
+            <strong id="minutes-stat">0</strong>
+            <span class="stat-unit">min</span>
+          </div>
+        </article>
+      </section>
+
+      <!-- # Fitness profile -->
+      <details class="personal-block" data-page="overview" id="my-profile">
+        <summary>Fitness profile <span id="profile-status">Set up profile</span></summary>
+        <form id="profile-form" class="personal-grid">
+          <label>Age (19+)<input name="age" type="number" min="19" max="110" required></label>
+          <label>Height (cm)<input name="height" type="number" min="100" max="250" step=".1" required></label>
+          <label>Weight (kg)<input name="weight" type="number" min="30" max="350" step=".1" required></label>
+          <label>Body goal
+            <select name="goal" required>
+              <option value="">Choose your goal</option>
+              <option value="maintain">Maintain</option>
+              <option value="lose">Fat loss</option>
+              <option value="gain">Muscle gain</option>
+              <option value="recomp">Recomposition</option>
+            </select>
+          </label>
+          <label>Sport (optional)<input name="sport" maxlength="70" placeholder="E.g. badminton"></label>
+          <button type="button" id="skip-sport">Skip sport</button>
+          <label class="estimate-field">Usual activity
+            <select name="activity" required>
+              <option value="">Choose level</option>
+              <option value="0">Inactive</option>
+              <option value="1">Low active</option>
+              <option value="2">Active</option>
+              <option value="3">Very active</option>
+            </select>
+          </label>
+          <label class="estimate-field">Energy equation
+            <select name="sex" required>
+              <option value="">Choose equation</option>
+              <option value="female">Female</option>
+              <option value="male">Male</option>
+              <option value="manual">Manual calories</option>
+            </select>
+          </label>
+          <button class="primary" id="save-profile">Save profile</button>
+        </form>
+        <p>Adult maintenance estimate using Health Canada’s energy equations. Choose activity including usual sports. Skip estimates during pregnancy or breastfeeding. Your existing target stays in place until you apply and generate.</p>
+        <div id="estimate"></div>
+      </details>
+      <!-- # Weekly progress -->
+      <section class="content-grid" id="progress" data-page="progress" hidden>
+        <article class="panel progress-panel">
+          <div class="panel-heading">
+            <div>
+              
+              <h2>Weekly progress</h2>
+            </div>
+            <span class="range-label">THIS WEEK</span>
+          </div>
+          <div class="chart-wrap">
+            <div class="y-labels" id="chart-scale" aria-hidden="true"></div>
+            <div class="chart" id="chart">
+              <div id="chart-grid" aria-hidden="true"></div>
+              <div class="bars" id="bars"></div>
+            </div>
+          </div>
+          <div class="chart-legend">
+            <span><i></i> Workouts completed</span>
+            <span id="chart-total">0 sessions</span>
+          </div>
+        </article>
+        <article class="panel goal-panel">
+          <div class="panel-heading">
+            <div>
+              <div class="eyebrow">AIM FOR THE WEEK</div>
+              <h2>Your consistency</h2>
+            </div>
+            <span class="target-tag" id="weekly-target"></span>
+          </div>
+          <div class="ring-wrap">
+            <div class="ring" id="ring">
+              <div>
+                <strong id="goal-percent">0%</strong>
+                <small>OF WEEKLY GOAL</small>
+              </div>
+            </div>
+          </div>
+          <div class="goal-copy">
+            <b id="goal-copy">Let’s get started.</b>
+            <span id="goal-sub">Log a workout to begin your week.</span>
+          </div>
+        </article>
+        <!-- # Workout history — undo a single entry without removing other exercises. -->
+        <article class="panel log-panel">
+          <div class="panel-heading"><h2>Workout history</h2></div>
+          <p class="log-hint">Delete an accidental entry here. Other exercises in the session will stay.</p>
+          <ul id="workout-history"></ul>
+          <button type="button" class="minor" id="more-logs" hidden>Show older entries</button>
+        </article>
+      </section>
+
+      <!-- # Workout planner -->
+      <section class="workout-section" id="workouts" data-page="workouts" hidden>
+        <div class="section-title">
+          <div>
+            
+            <h2>Workout planner</h2>
+          </div>
+          <a href="#predictor" class="minor">Rep predictor ↗</a>
+        </div>
+        <section class="personal-block" id="coach">
+
+          <!-- # Workout preferences -->
+          <details id="plan-options" class="fold" open>
+              <summary>Workout settings</summary>
+            <form id="coach-settings">
+              <div class="personal-grid">
+                <label>Where do you train?
+                  <select id="place" required>
+                    <option value="">Choose location</option>
+                    <option value="home">Home</option>
+                    <option value="gym">Gym</option>
+                  </select>
+                </label>
+                <label>Experience
+                  <select id="experience">
+                    <option value="beginner">Beginner</option>
+                    <option value="intermediate">Intermediate</option>
+                    <option value="expert">Advanced</option>
+                  </select>
+                </label>
+                <label>Days per week
+                  <select id="training-days">
+                    <option>2</option>
+                    <option>3</option>
+                    <option selected>4</option>
+                    <option>5</option>
+                    <option>6</option>
+                  </select>
+                </label>
+                <label>Time available
+                  <select id="training-time">
+                    <option value="15">15 min</option>
+                    <option value="20">20 min</option>
+                    <option value="30" selected>30 min</option>
+                    <option value="45">45 min</option>
+                    <option value="60">60 min</option>
+                  </select>
+                </label>
+                <label>Session limit
+                  <select id="tired">
+                    <option value="fresh">Automatic</option>
+                    <option value="moderate">Lighter at most</option>
+                    <option value="high">Take a rest day</option>
+                  </select>
+                </label>
+              </div>
+              <details class="workout-options">
+                <summary>Available equipment <span id="gear-count"></span></summary>
+
+                <!-- # Equipment -->
+                <fieldset id="gear">
+                  <legend>Choose only equipment you can use. Leave blank for bodyweight.</legend>
+                </fieldset>
+              </details>
+              <details class="workout-options">
+                <summary>Exercise preferences <span id="choice-count"></span></summary>
+                <p>Choose a favourite for each slot or leave it on automatic. Options match your experience and equipment. Recovery and session limits still apply.</p>
+
+                <!-- # Exercise preferences -->
+                <div class="personal-grid" id="movement-choices">
+                  <label>Strength<select data-kind="Strength"></select></label>
+                  <label>Cardio<select data-kind="Cardio"></select></label>
+                  <label>Warm-up<select data-kind="Mobility"></select></label>
+                  <label>Cool-down<select data-kind="Flexibility"></select></label>
+                </div>
+              </details>
+              <button class="primary">Update week</button>
+              <button type="button" class="minor" id="discard-workout" hidden>Discard changes</button>
+            </form>
+
+          </details>
+
+          <p id="workout-status" class="draft-notice" role="status" hidden></p>
+          <!-- # Workout split and daily suggestions -->
+          <div id="coach-result" aria-live="polite"></div>
+
+          <!-- # Workout logging -->
+          <details id="record-box" class="fold" hidden>
+            <summary>Record a strength exercise</summary>
+            <details><summary>How to log sets</summary><p>Exercises logged less than 90 minutes apart on the same day count as one workout. Don’t quick-log it again. Each saved session keeps your current age, height and weight for future comparisons. Use extra weight only, or 0 for bodyweight. Keep the same weight convention across sessions.</p></details>
+            <form id="completed">
+              <label>Exercise<select required id="lift"></select></label>
+              <div id="lift-info"></div>
+              <div id="set-rows"></div>
+              <button type="button" id="more-sets" class="minor">+ Add set</button>
+              <div class="personal-grid">
+                <label>Minutes<input id="duration" type="number" min="1" max="360" required></label>
+                <label>Burn (kcal, optional)<input type="number" min="0" max="5000" id="burn" placeholder="From your tracker"></label>
+              </div>
+              <p>RPE is perceived effort from 1 to 10. Only log sets you completed. How did the exercise feel?</p>
+              <div class="effort">
+                <button type="button" data-effort="easy">Easy</button>
+                <button type="button" data-effort="right">Just right</button>
+                <button type="button" data-effort="hard">Difficult</button>
+              </div>
+              <button class="primary" id="save-session">Save session</button>
+            </form>
+          </details>
+
+          <!-- # Workout history -->
+          <details id="training-history">
+            <summary>Training history &amp; progress</summary>
+            <a class="log-history-link" href="#progress">Manage or delete workout entries in Progress</a>
+            <div id="past-sessions"></div>
+          </details>
+        </section>
+        <!-- # Quick log — show the catalogue on request -->
+        <details class="fold extra" id="quick-log">
+            <summary>Quick log a workout</summary>
+            <label class="search"><span>⌕</span><input id="search" placeholder="Search exercises"></label>
+
+          <!-- # Quick log filters -->
+          <div class="filters" id="filters">
+            <button class="filter active" data-filter="All">All workouts</button>
+            <button class="filter" data-filter="Strength">Strength</button>
+            <button class="filter" data-filter="Cardio">Cardio</button>
+            <button class="filter" data-filter="Mobility">Mobility</button>
+          </div>
+          <div class="workout-grid" id="workout-grid"></div>
+        </details>
+      </section>
+
+      <!-- # Meal planner -->
+      <section class="meal-section" id="meals" data-page="meals" hidden>
+        <div class="section-title">
+          <div>
+            
+            <h2>Meal planner</h2>
+          </div>
+          <button type="button" class="minor" aria-controls="meal-settings" aria-pressed="false" data-diet-view>Settings</button>
+        </div>
+        <div class="diet-nav" role="group" aria-label="Meal planner views">
+          <button type="button" aria-controls="meal-results" aria-pressed="true" data-diet-view>Week plan</button>
+          <button type="button" aria-controls="food-log" aria-pressed="false" data-diet-view>Food log</button>
+          <button type="button" aria-controls="week-archive" aria-pressed="false" data-diet-view>History</button>
+        </div>
+
+        <!-- # Daily meals -->
+        <p id="menu-notice" class="draft-notice" role="status" hidden></p>
+        <div id="meal-results" class="meal-results">Loading your week…</div>
+
+        <!-- # Food log -->
+        <section class="personal-block" id="food-log" hidden>
+          <div class="food-heading">
+            <h3>Food log</h3>
+            <input type="date" id="intake-date" aria-label="Food log date">
+          </div>
+          <div id="diary" aria-live="polite"></div>
+          <details class="manual-food">
+            <summary>Add a food or drink</summary>
+            <form id="log-food" class="personal-grid">
+              <label>Food or drink<input name="name" maxlength="100" required placeholder="e.g. Masala chai"></label>
+              <label>Calories (kcal)<input name="kcal" type="number" min="1" max="20000" required></label>
+              <label>Protein (g)<input name="protein" type="number" min="0" max="2000" step=".1" placeholder="Optional"></label>
+              <label>Carbs (g)<input name="carbs" type="number" min="0" max="2000" step=".1" placeholder="Optional"></label>
+              <label>Fat (g)<input name="fat" type="number" min="0" max="2000" step=".1" placeholder="Optional"></label>
+              <button class="primary">Add food</button>
+            </form>
+          </details>
+        </section>
+
+        <!-- # Meal history -->
+        <section class="personal-block" id="week-archive" hidden>
+          <h3>Saved meal plans</h3>
+          <div id="archives"></div>
+        </section>
+
+        <!-- # Meal planner settings -->
+        <form class="meal-settings" id="meal-settings" hidden>
+          <div class="diet-grid">
+            <div class="diet-column">
+              <h3>Goal &amp; diet</h3>
+              <div class="setting-row">
+                <label for="goal-select">Your goal</label>
+                <select id="goal-select">
+                  <option value="lose">Fat loss</option>
+                  <option value="maintain">Maintain</option>
+                  <option value="gain">Muscle gain</option>
+                </select>
+              </div>
+              <div class="setting-row">
+                <label for="diet-select">Eating style</label>
+                <select id="diet-select">
+                  <option value="any">No preference</option>
+                  <option value="vegetarian">Vegetarian</option>
+                  <option value="vegan">Vegan</option>
+                  <option value="non-vegetarian">Non-vegetarian + veg</option>
+                </select>
+              </div>
+              <button type="button" class="minor" id="apply-profile">Use profile estimate</button>
+              <fieldset class="energy-box">
+                <legend>Calorie plan</legend>
+                <label>Mode
+                  <select id="energy-mode">
+                    <option value="direct">Set target directly</option>
+                    <option value="maintenance">Maintenance</option>
+                    <option value="deficit">Deficit</option>
+                    <option value="surplus">Surplus</option>
+                  </select>
+                </label>
+                <label><span id="energy-label">Daily target (kcal)</span><input id="calorie-target" type="number" min="1" max="5000" step="1" value="2000" required></label>
+
+                <!-- # Calories -->
+                <div id="offset-fields" hidden>
+                  <label>Adjustment
+                    <select id="amount-choice">
+                      <option value="100">100 kcal</option>
+                      <option value="200">200 kcal</option>
+                      <option value="300">300 kcal</option>
+                      <option value="custom">Custom</option>
+                    </select>
+                  </label>
+                  <label id="custom-line" hidden>Custom kcal<input type="number" id="amount-value" min="1" max="1000" step="1"></label>
+                </div>
+                <output id="net-target" aria-live="polite"></output>
+                <small>Use your own maintenance estimate. Adult planning tool only. Workout calories stay separate.</small>
+              </fieldset>
+            </div>
+            <div class="diet-column">
+              <h3>Macro targets</h3>
+
+              <!-- # Macro goals -->
+              <button type="button" id="auto-macros" class="minor">Calculate macro targets</button>
+              <fieldset class="macro-inputs">
+                <legend>Daily goals in grams</legend>
+                <div>
+                  <label>Protein (g)<input type="number" min="1" max="1000" step="1" placeholder="—" id="target-protein"></label>
+                  <label>Carbs (g)<input type="number" min="1" max="1000" step="1" placeholder="—" id="target-carbs"></label>
+                  <label>Fat (g)<input type="number" min="1" max="1000" step="1" placeholder="—" id="target-fat"></label>
+                </div>
+              </fieldset>
+              <details class="ingredient-settings">
+                <summary id="avoid-title">Ingredient exclusions</summary>
+                <fieldset class="avoid-field">
+                  <legend>Exclude matches and possible sources</legend>
+                  <div class="allergen-list">
+                    <label><input type="checkbox" value="dairy"> Milk / dairy</label>
+                    <label><input type="checkbox" value="eggs"> Eggs</label>
+                    <label><input type="checkbox" value="fish"> Fish</label>
+                    <label><input type="checkbox" value="gluten"> Gluten</label>
+                    <label><input type="checkbox" value="peanuts"> Peanuts</label>
+                    <label><input type="checkbox" value="sesame"> Sesame</label>
+                    <label><input type="checkbox" value="soy"> Soy</label>
+                    <label><input type="checkbox" value="tree nuts"> Tree nuts</label>
+                    <label><input type="checkbox" value="shellfish"> Shellfish</label>
+                    <label><input type="checkbox" value="wheat"> Wheat</label>
+                    <label><input type="checkbox" value="oats"> Oats</label>
+                    <label><input type="checkbox" value="mustard"> Mustard</label>
+                    <label><input type="checkbox" value="celery"> Celery</label>
+                    <label><input type="checkbox" value="lupin"> Lupin</label>
+                    <label><input type="checkbox" value="sulphites"> Sulphites</label>
+                  </div>
+                </fieldset>
+              </details>
+              <p class="planner-note">Screening may miss allergens and cross-contact. Verify ingredients, packaging and preparation. Excluding gluten also removes unverified oats.</p>
+            </div>
+          </div>
+          <div class="diet-save">
+            <p id="diet-status" role="status"></p>
+            <button type="button" id="discard-diet" class="minor" hidden>Discard changes</button>
+            <button class="generate-btn" type="submit">Generate week →</button>
+          </div>
+        </form>
+      </section>
+
+      <!-- # Rep predictor -->
+      <section class="meal-section" id="predictor" data-page="predictor" hidden>
+        <div class="section-title">
+          <div>
+            <div class="eyebrow">TRAINING</div>
+            <h2>Rep predictor</h2>
+            
+          </div>
+
+        </div>
+        <div class="meal-layout">
+
+          <!-- # KNN inputs -->
+          <form class="meal-settings" id="predict-form">
+            <div class="setting-row">
+              <label for="ml-exercise">Exercise</label>
+              <select id="ml-exercise" required></select>
+            </div>
+            <div class="setting-row">
+              <label for="ml-weight">Weight (kg)</label>
+              <input id="ml-weight" type="number" min="0" placeholder="Enter weight" step="any" required>
+            </div>
+            <div class="setting-row">
+              <label for="ml-rpe">Effort (RPE 1–10)</label>
+              <input id="ml-rpe" type="number" min="1" max="10" placeholder="1–10" step="any" required>
+            </div>
+            <p class="planner-note" id="ml-range"></p>
+            <button class="generate-btn" id="predict-button" type="submit" disabled>Estimate repetitions <span>→</span></button>
+            <p class="planner-note">RPE means how hard a set feels, from 1 (easy) to 10 (maximum).</p>
+          </form>
+          <article class="dataset-panel" aria-live="polite">
+            <div class="eyebrow">REP ESTIMATE</div>
+            <div class="stat-value">
+              <strong id="ml-result">—</strong>
+              <span class="stat-unit">estimated reps</span>
+            </div>
+            <p id="ml-detail" class="meal-intro">Choose an exercise and enter its weight and effort.</p>
+            <small>Estimate only. This is not a training target.</small>
+          </article>
+        </div>
+        <details class="fold extra">
+          <summary>Import my past sets</summary>
+          <p>Private to this account. This replaces only the previous import and leaves workout totals unchanged. Use earlier dates than your first strength log. Match exercise names exactly.</p>
+          <p>CSV header <code>date,exercise,weight_kg,reps,rpe</code></p>
+          <p>Example row <code>2025-01-20,Pushups,0,12,7</code></p>
+          <p>One set per row. Use plain names without commas or quotation marks. Maximum 5,000 sets or 500 KB.</p>
+          <input id="past-file" aria-label="Past workout CSV" type="file" accept=".csv">
+          <button type="button" class="filter" id="past-save">Import sets</button>
+          <button type="button" class="filter" id="past-clear" disabled>Remove import</button>
+          <p role="status" id="past-status"></p>
+        </details>
+        <details class="fold extra">
+          <summary>How the estimate works</summary>
+          <p id="model-source">Loading workout records…</p>
+          <p>The predictor compares similar sets of the same exercise. If effort data is missing, it uses weight alone and flags low confidence.</p>
+        </details>
+      </section>
+
+      <!-- # Data library -->
+      <section class="dataset-section" id="library" data-page="library" hidden>
+        <div class="section-title">
+          <div>
+            <div class="eyebrow">OFFLINE REFERENCE</div>
+            <h2>Exercise &amp; food library</h2>
+          </div>
+          <label class="search"><span>⌕</span><input type="search" id="lib-query" aria-label="Search the library" placeholder="Search records"></label>
+        </div>
+        <div class="filters" id="lib-tabs"></div>
+        <p id="lib-status" role="status">Loading records…</p>
+        <div id="lib-items"></div>
+        <button class="filter" id="lib-more" hidden>Show more</button>
+      </section>
+
+      <!-- # Imported workout data -->
+      <!-- # Library — keep historical statistics separate from search results -->
+      <details class="fold extra" data-page="library" hidden>
+        <summary>Original workout statistics</summary>
+        <section class="dataset-section" id="dataset" hidden>
+          <div class="section-title">
+            <div>
+              <div class="eyebrow">DATA-DRIVEN TRAINING INSIGHTS</div>
+              <h2>Original workout log</h2>
+              <p class="meal-intro" id="dataset-source">Loading imported workout records…</p>
+            </div>
+            <span class="planner-badge">READ-ONLY DATASET</span>
+          </div>
+          <div class="dataset-stats" id="dataset-stats"></div>
+          <div class="dataset-panels">
+            <article class="dataset-panel">
+              <div class="eyebrow">MOST LOGGED EXERCISES</div>
+              <div id="top-exercises" class="dataset-rows"></div>
+            </article>
+            <article class="dataset-panel">
+              <div class="eyebrow">SESSION CATEGORIES</div>
+              <div id="dataset-categories" class="dataset-rows"></div>
+            </article>
+          </div>
+          <p class="dataset-note">Dataset records are separate from your personal workout log. Rep counts, weights, and effort values are descriptive statistics from the supplied workout CSV; they are not targets or coaching advice.</p>
+        </section>
+      </details>
+    </main>
+
+    <!-- # Status messages -->
+    <div class="toast" id="toast" role="status"></div>
+
+    <dialog class="security-box" id="security-panel" aria-labelledby="security-heading">
+      <button class="filter" id="security-close" type="button">Close</button>
+      <h2 id="security-heading">Account security</h2>
+      <p id="verification-status"></p>
+      <div id="verify-tools" hidden>
+        <button type="button" id="request-verification">Email me a code</button>
+        <form data-action="verify">
+          <label>Verification code<input name="code" required maxlength="48" autocomplete="one-time-code"></label>
+          <button>Verify email</button>
+        </form>
+      </div>
+      <details>
+        <summary>Save a recovery key</summary>
+        <p>Use this key once to reset a forgotten password, even offline. A new key replaces the old one.</p>
+        <form data-action="backup">
+          <label>Current password<input name="current" type="password" autocomplete="current-password" required></label>
+          <button>Create recovery key</button>
+        </form>
+      </details>
+      <details>
+        <summary>Change password</summary>
+        <p>This signs you out everywhere and clears recovery keys.</p>
+        <form data-action="password">
+          <label>Current password<input name="current" type="password" autocomplete="current-password" required></label>
+          <label>New password<input name="password" type="password" minlength="8" maxlength="128" autocomplete="new-password" required></label>
+          <button>Change password</button>
+        </form>
+      </details>
+      <details>
+        <summary>Delete my account</summary>
+        <p>This permanently removes your account, imports, workouts and meal records from this database.</p>
+        <form data-action="delete">
+          <label>Current password<input name="current" type="password" autocomplete="current-password" required></label>
+          <label>Type DELETE to confirm<input name="confirm" required pattern="DELETE" autocomplete="off"></label>
+          <button class="danger">Permanently delete account</button>
+        </form>
+      </details>
+      <p id="security-message" role="status"></p>
+    </dialog>
+    <script src="account.js"></script>
+    <!-- # Browser scripts — shared controls load first -->
+    <script src="dashboard.js"></script>
+    <script src="meals.js"></script>
+    <script src="app.js"></script>
+    <script src="predictor.js"></script>
+    <script src="training.js"></script>
+    <script src="library.js"></script>
+  </body>
+</html>

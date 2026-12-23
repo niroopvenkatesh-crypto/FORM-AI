@@ -1,0 +1,72 @@
+<!doctype html>
+<!-- # Login — FORM AI -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111312">
+    <title>Sign in — FORM</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body class="login-page">
+    <main class="login-shell">
+      <section class="login-art" aria-label="FORM fitness">
+        <a class="brand" href="login.html"><span class="brand-mark">F</span><span>FORM<span class="brand-dot">.</span></span></a>
+        <div class="art-copy">
+          <div class="eyebrow"><span class="live-dot"></span> YOUR FITNESS, IN FOCUS</div>
+          <h1>Show up.<br><em>Feel the shift.</em></h1>
+          <p>Your workouts, meals and progress in one place.</p>
+        </div>
+
+        <div class="decor-ring ring-one"></div>
+        <div class="decor-ring ring-two"></div>
+      </section>
+      <section class="login-form-side">
+        <div class="login-mobile-brand">
+          <span class="brand-mark">F</span>
+          <span>FORM<span class="brand-dot">.</span></span>
+        </div>
+        <div class="login-box">
+          <div class="eyebrow" id="form-eyebrow">WELCOME BACK</div>
+          <h2 id="form-title">Sign in to FORM</h2>
+          <p class="login-subtitle" id="form-subtitle">Pick up where you left off.</p>
+
+          <!-- # Login and registration -->
+          <form id="login-form">
+            <div id="name-field" hidden>
+              <label for="name">Your name</label>
+              <input id="name" type="text" autocomplete="name" placeholder="Your name" minlength="2" maxlength="60">
+            </div>
+            <label for="email">Email address</label>
+            <input id="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+            <label for="password">Password</label>
+            <div class="password-wrap">
+              <input id="password" type="password" autocomplete="current-password" placeholder="At least 8 characters" required minlength="8">
+              <button type="button" id="toggle-password" aria-label="Show password">Show</button>
+            </div>
+            <button class="login-submit" id="submit-button" type="submit">Sign in <span>→</span></button>
+            <p class="login-error" id="login-error" role="alert"></p>
+          </form>
+          <p class="signup-prompt" id="signup-prompt">New to FORM? <button id="switch-mode" type="button">Create an account</button></p>
+          <details class="recovery-tools">
+            <summary>Forgot password?</summary>
+            <form id="forgot-form">
+              <label>Verified account email<input name="email" type="email" autocomplete="email" required></label>
+              <button type="submit">Send reset code</button>
+            </form>
+            <form id="reset-form">
+              <label>Email code or saved recovery key<input name="code" maxlength="48" autocomplete="one-time-code" required></label>
+              <label>New password<input name="password" type="password" minlength="8" maxlength="128" autocomplete="new-password" required></label>
+              <button type="submit">Reset password</button>
+            </form>
+            <p id="recovery-message" role="status"></p>
+          </details>
+          <p class="demo-note">Use a unique password. Save a recovery key in Account after signing in.</p>
+        </div>
+        <div class="login-footer">© 2026 FORM <span>·</span> Move with intention.</div>
+      </section>
+    </main>
+    <script src="account.js"></script>
+    <script src="login.js"></script>
+  </body>
+</html>

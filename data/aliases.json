@@ -1,0 +1,128 @@
+{
+  "shellfish": [
+    "crustaceans",
+    "crab",
+    "lobster",
+    "crayfish",
+    "prawn",
+    "shrimp",
+    "molluscs",
+    "mollusc",
+    "mollusks",
+    "mollusk",
+    "squid",
+    "cuttlefish",
+    "oysters",
+    "oyster",
+    "mussels",
+    "mussel",
+    "clams",
+    "clam",
+    "scallops",
+    "scallop"
+  ],
+  "eggs": [
+    "eggs",
+    "egg",
+    "barn egg",
+    "egg whites",
+    "egg white",
+    "egg yolks",
+    "egg yolk",
+    "whole eggs",
+    "whole egg"
+  ],
+  "fish": [
+    "fish",
+    "fishes",
+    "cod",
+    "mackerel",
+    "flounder",
+    "halibut",
+    "turbot",
+    "haddock",
+    "salmon",
+    "trout",
+    "tuna",
+    "sardine",
+    "sardines"
+  ],
+  "peanuts": [
+    "peanuts",
+    "peanut",
+    "arachis hypogaea",
+    "groundnut",
+    "groundnuts"
+  ],
+  "soy": [
+    "soybeans",
+    "soya",
+    "soja",
+    "soia",
+    "soy",
+    "soya bean",
+    "soy flour",
+    "soya flour",
+    "soy lecithin",
+    "soy lecithins",
+    "soya lecithin",
+    "soya lecithins",
+    "soy lecithines",
+    "soy protein isolate",
+    "soya products",
+    "black soy bean",
+    "soy bean oil"
+  ],
+  "dairy": [
+    "milk",
+    "lactose",
+    "whey",
+    "dairy",
+    "butter",
+    "buttermilk",
+    "cream",
+    "yogurt",
+    "cheese",
+    "yoghurt",
+    "parmigiano reggiano",
+    "grana padano",
+    "milk chocolate coating",
+    "milk powder",
+    "milk protein"
+  ],
+  "tree nuts": [
+    "almonds",
+    "hazelnuts",
+    "walnuts",
+    "cashews",
+    "cashew",
+    "pecan nuts",
+    "pecan",
+    "brazil nuts",
+    "pistachio nuts",
+    "pistachio",
+    "macadamia",
+    "macadamia nuts",
+    "queensland nuts",
+    "tree nuts",
+    "treenuts"
+  ],
+  "celery": [
+    "celery",
+    "celeriac"
+  ],
+  "sesame": [
+    "sesame seeds",
+    "sesame"
+  ],
+  "sulphites": [
+    "sulphur dioxide and sulphites",
+    "sulphur dioxide",
+    "sulphites",
+    "sulfites"
+  ],
+  "lupin": [
+    "lupin",
+    "lupine"
+  ]
+}

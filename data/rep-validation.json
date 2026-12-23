@@ -1,0 +1,102 @@
+{
+  "coverage": {
+    "fixed": {
+      "train": 247,
+      "test": 61,
+      "insufficientHistory": 28,
+      "aboveMax": 5,
+      "inRange": {
+        "sets": 28,
+        "hits": 19,
+        "mae": 1.7286
+      },
+      "flagged": {
+        "sets": 0,
+        "hits": 0,
+        "mae": null
+      },
+      "allPredictions": {
+        "sets": 28,
+        "hits": 19,
+        "mae": 1.7286
+      },
+      "rollingRanking": {
+        "hits": 37,
+        "picks": 80,
+        "precision5": 0.4625
+      }
+    },
+    "rolling": {
+      "train": 247,
+      "test": 61,
+      "insufficientHistory": 16,
+      "aboveMax": 4,
+      "inRange": {
+        "sets": 41,
+        "hits": 36,
+        "mae": 1.0854
+      },
+      "flagged": {
+        "sets": 0,
+        "hits": 0,
+        "mae": null
+      },
+      "allPredictions": {
+        "sets": 41,
+        "hits": 36,
+        "mae": 1.0854
+      },
+      "rollingRanking": {
+        "hits": 37,
+        "picks": 80,
+        "precision5": 0.4625
+      }
+    },
+    "historicalWalkForward": {
+      "train": 58,
+      "test": 250,
+      "insufficientHistory": 41,
+      "aboveMax": 59,
+      "inRange": {
+        "sets": 147,
+        "hits": 121,
+        "mae": 1.4796
+      },
+      "flagged": {
+        "sets": 3,
+        "hits": 2,
+        "mae": 1.6667
+      },
+      "allPredictions": {
+        "sets": 150,
+        "hits": 123,
+        "mae": 1.4833
+      },
+      "rollingRanking": {
+        "hits": 193,
+        "picks": 315,
+        "precision5": 0.6127
+      }
+    }
+  },
+  "wholeFixed": {
+    "mae": 1.7142857142857142,
+    "hits": 22
+  },
+  "step9": {
+    "mae": 2.235714285714286,
+    "withinTwo": 18,
+    "rolling": 2.0857142857142854
+  },
+  "rollingWithinTwo": 25,
+  "rolling": 0.875,
+  "rollingOld": 2.335714285714286,
+  "rollingMean": 2.0635983554962305,
+  "previous": 3.110714285714286,
+  "train": 247,
+  "test": 61,
+  "n": 28,
+  "mae": 1.7285714285714289,
+  "baselineMAE": 2.1545068027210887,
+  "withinTwo": 19
+}

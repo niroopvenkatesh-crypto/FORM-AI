@@ -1,0 +1,27 @@
+{
+  "name": "form-fitness-log",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local full-stack workout log with SQLite authentication.",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test --test-concurrency=3",
+    "test:api": "node --test tests/server-security.test.js tests/release.test.js",
+    "test:load": "node qa/load.js",
+    "test:ui": "node qa/browser.js",
+    "verify": "node ml/evaluation/verify-ranking.js",
+    "admin": "node backend/accounts/setup-admin.js",
+    "evaluate": "node ml/evaluation/validate-reps.js && node ml/evaluation/validate-load.js && node ml/evaluation/verify-ranking.js",
+    "lint": "eslint .",
+    "format": "prettier --write \"**/*.{js,cjs}\"",
+    "format:check": "prettier --check \"**/*.{js,cjs}\""
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "devDependencies": {
+    "eslint": "10.17.0",
+    "playwright": "1.58.2",
+    "prettier": "3.10.3"
+  }
+}

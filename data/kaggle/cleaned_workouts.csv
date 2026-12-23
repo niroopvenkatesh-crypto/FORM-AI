@@ -1,0 +1,329 @@
+title,start_time,end_time,exercise_title,superset_id,set_index,set_type,weight_kg,reps,rpe
+Legs,"Nov 5, 2026, 6:50 PM","Nov 5, 2026, 7:14 PM",Leg Extension (Machine),0.0,0,failure,100.0,30.0,10.0
+Legs,"Nov 5, 2026, 6:50 PM","Nov 5, 2026, 7:14 PM",Squat (Barbell),0.0,0,failure,85.0,9.0,10.0
+Legs,"Nov 5, 2026, 6:50 PM","Nov 5, 2026, 7:14 PM",Seated Leg Curl (Machine),,0,failure,100.0,31.0,10.0
+Legs,"Nov 5, 2026, 6:50 PM","Nov 5, 2026, 7:14 PM",Seated Calf Raise,,0,failure,75.0,19.0,10.0
+Arms,"Nov 2, 2026, 6:42 PM","Nov 2, 2026, 7:08 PM",Overhead Press (Barbell),,0,failure,50.0,8.0,10.0
+Arms,"Nov 2, 2026, 6:42 PM","Nov 2, 2026, 7:08 PM",Rear Delt Reverse Fly (Machine),,0,failure,85.0,11.0,10.0
+Arms,"Nov 2, 2026, 6:42 PM","Nov 2, 2026, 7:08 PM",Bicep Curl (Barbell),,0,failure,40.0,10.0,10.0
+Arms,"Nov 2, 2026, 6:42 PM","Nov 2, 2026, 7:08 PM",Triceps Pushdown,0.0,0,failure,75.0,8.0,
+Arms,"Nov 2, 2026, 6:42 PM","Nov 2, 2026, 7:08 PM",Triceps Extension (Dumbbell),0.0,0,failure,22.5,10.0,10.0
+Legs,"Oct 29, 2026, 6:40 PM","Oct 29, 2026, 7:05 PM",Leg Extension (Machine),0.0,0,failure,100.0,30.0,10.0
+Legs,"Oct 29, 2026, 6:40 PM","Oct 29, 2026, 7:05 PM",Squat (Barbell),0.0,0,failure,85.0,9.0,10.0
+Legs,"Oct 29, 2026, 6:40 PM","Oct 29, 2026, 7:05 PM",Seated Leg Curl (Machine),,0,failure,100.0,31.0,10.0
+Legs,"Oct 29, 2026, 6:40 PM","Oct 29, 2026, 7:05 PM",Seated Calf Raise,,0,failure,75.0,19.0,10.0
+Chest and Back 🐯🐅,"Oct 26, 2026, 6:13 PM","Oct 26, 2026, 6:36 PM",Chest Fly (Machine),0.0,0,failure,80.0,7.0,10.0
+Chest and Back 🐯🐅,"Oct 26, 2026, 6:13 PM","Oct 26, 2026, 6:36 PM",Incline Bench Press (Dumbbell),0.0,0,failure,50.0,7.0,10.0
+Chest and Back 🐯🐅,"Oct 26, 2026, 6:13 PM","Oct 26, 2026, 6:36 PM",Reverse Grip Lat Pulldown (Cable),,0,failure,80.0,15.0,10.0
+Chest and Back 🐯🐅,"Oct 26, 2026, 6:13 PM","Oct 26, 2026, 6:36 PM",Seated Cable Row - V Grip (Cable),,0,failure,75.0,10.0,10.0
+Legs,"Oct 12, 2026, 6:25 PM","Oct 12, 2026, 6:50 PM",Leg Extension (Machine),0.0,0,failure,100.0,30.0,10.0
+Legs,"Oct 12, 2026, 6:25 PM","Oct 12, 2026, 6:50 PM",Squat (Barbell),0.0,0,failure,85.0,9.0,10.0
+Legs,"Oct 12, 2026, 6:25 PM","Oct 12, 2026, 6:50 PM",Seated Leg Curl (Machine),,0,failure,100.0,31.0,10.0
+Legs,"Oct 12, 2026, 6:25 PM","Oct 12, 2026, 6:50 PM",Seated Calf Raise,,0,failure,70.0,22.0,10.0
+Arms,"Oct 9, 2026, 6:25 PM","Oct 9, 2026, 6:51 PM",Overhead Press (Barbell),,0,failure,50.0,6.0,10.0
+Arms,"Oct 9, 2026, 6:25 PM","Oct 9, 2026, 6:51 PM",Rear Delt Reverse Fly (Machine),,0,failure,85.0,10.0,10.0
+Arms,"Oct 9, 2026, 6:25 PM","Oct 9, 2026, 6:51 PM",Bicep Curl (Barbell),,0,failure,40.0,8.0,10.0
+Arms,"Oct 9, 2026, 6:25 PM","Oct 9, 2026, 6:51 PM",Triceps Pushdown,0.0,0,failure,75.0,8.0,10.0
+Arms,"Oct 9, 2026, 6:25 PM","Oct 9, 2026, 6:51 PM",Triceps Extension (Dumbbell),0.0,0,failure,20.0,12.0,10.0
+Legs,"Oct 5, 2026, 5:46 PM","Oct 5, 2026, 6:13 PM",Leg Extension (Machine),0.0,0,failure,100.0,27.0,10.0
+Legs,"Oct 5, 2026, 5:46 PM","Oct 5, 2026, 6:13 PM",Squat (Barbell),0.0,0,failure,85.0,8.0,10.0
+Legs,"Oct 5, 2026, 5:46 PM","Oct 5, 2026, 6:13 PM",Seated Leg Curl (Machine),,0,failure,100.0,30.0,10.0
+Legs,"Oct 5, 2026, 5:46 PM","Oct 5, 2026, 6:13 PM",Seated Calf Raise,,0,failure,70.0,20.0,10.0
+Chest and Back 🐯🐅,"Oct 1, 2026, 5:50 PM","Oct 1, 2026, 6:16 PM",Chest Fly (Machine),0.0,0,failure,80.0,7.0,10.0
+Chest and Back 🐯🐅,"Oct 1, 2026, 5:50 PM","Oct 1, 2026, 6:16 PM",Incline Bench Press (Barbell),0.0,0,failure,60.0,7.0,10.0
+Chest and Back 🐯🐅,"Oct 1, 2026, 5:50 PM","Oct 1, 2026, 6:16 PM",Reverse Grip Lat Pulldown (Cable),,0,failure,80.0,15.0,
+Chest and Back 🐯🐅,"Oct 1, 2026, 5:50 PM","Oct 1, 2026, 6:16 PM",Seated Cable Row - V Grip (Cable),,0,failure,75.0,10.0,
+Legs,"Sep 28, 2026, 5:57 PM","Sep 28, 2026, 6:25 PM",Leg Extension (Machine),0.0,0,failure,100.0,27.0,10.0
+Legs,"Sep 28, 2026, 5:57 PM","Sep 28, 2026, 6:25 PM",Squat (Barbell),0.0,0,failure,85.0,8.0,10.0
+Legs,"Sep 28, 2026, 5:57 PM","Sep 28, 2026, 6:25 PM",Seated Leg Curl (Machine),,0,failure,100.0,30.0,10.0
+Legs,"Sep 28, 2026, 5:57 PM","Sep 28, 2026, 6:25 PM",Seated Calf Raise,,0,failure,70.0,18.0,10.0
+Arms,"Sep 25, 2026, 5:46 PM","Sep 25, 2026, 6:13 PM",Overhead Press (Barbell),,0,failure,45.0,7.0,10.0
+Arms,"Sep 25, 2026, 5:46 PM","Sep 25, 2026, 6:13 PM",Rear Delt Reverse Fly (Machine),,0,failure,80.0,11.0,10.0
+Arms,"Sep 25, 2026, 5:46 PM","Sep 25, 2026, 6:13 PM",Bicep Curl (Barbell),,0,failure,40.0,7.0,10.0
+Arms,"Sep 25, 2026, 5:46 PM","Sep 25, 2026, 6:13 PM",Triceps Pushdown,0.0,0,failure,75.0,12.0,10.0
+Arms,"Sep 25, 2026, 5:46 PM","Sep 25, 2026, 6:13 PM",Triceps Extension (Dumbbell),0.0,0,failure,20.0,10.0,
+Legs,"Sep 10, 2026, 6:02 PM","Sep 10, 2026, 6:30 PM",Leg Extension (Machine),0.0,0,failure,100.0,26.0,10.0
+Legs,"Sep 10, 2026, 6:02 PM","Sep 10, 2026, 6:30 PM",Hack Squat (Machine),0.0,0,failure,50.0,11.0,10.0
+Legs,"Sep 10, 2026, 6:02 PM","Sep 10, 2026, 6:30 PM",Seated Leg Curl (Machine),,0,failure,100.0,27.0,10.0
+Legs,"Sep 10, 2026, 6:02 PM","Sep 10, 2026, 6:30 PM",Seated Calf Raise,,0,failure,65.0,21.0,10.0
+Chest and Back 🐯🐅,"Sep 5, 2026, 5:37 PM","Sep 5, 2026, 6:03 PM",Chest Fly (Machine),0.0,0,failure,80.0,7.0,10.0
+Chest and Back 🐯🐅,"Sep 5, 2026, 5:37 PM","Sep 5, 2026, 6:03 PM",Incline Bench Press (Dumbbell),0.0,0,failure,50.0,6.0,10.0
+Chest and Back 🐯🐅,"Sep 5, 2026, 5:37 PM","Sep 5, 2026, 6:03 PM",Reverse Grip Lat Pulldown (Cable),,0,failure,80.0,15.0,10.0
+Chest and Back 🐯🐅,"Sep 5, 2026, 5:37 PM","Sep 5, 2026, 6:03 PM",Seated Cable Row - V Grip (Cable),,0,failure,70.0,12.0,10.0
+Legs,"Sep 2, 2026, 5:53 PM","Sep 2, 2026, 6:22 PM",Leg Extension (Machine),0.0,0,failure,100.0,25.0,10.0
+Legs,"Sep 2, 2026, 5:53 PM","Sep 2, 2026, 6:22 PM",Hack Squat (Machine),0.0,0,failure,45.0,13.0,10.0
+Legs,"Sep 2, 2026, 5:53 PM","Sep 2, 2026, 6:22 PM",Seated Leg Curl (Machine),,0,failure,100.0,25.0,10.0
+Legs,"Sep 2, 2026, 5:53 PM","Sep 2, 2026, 6:22 PM",Seated Calf Raise,,0,failure,65.0,15.0,10.0
+Arms,"Aug 29, 2026, 5:49 PM","Aug 29, 2026, 6:14 PM",Lateral Raise (Dumbbell),,0,failure,30.0,12.0,10.0
+Arms,"Aug 29, 2026, 5:49 PM","Aug 29, 2026, 6:14 PM",Rear Delt Reverse Fly (Machine),,0,failure,80.0,11.0,10.0
+Arms,"Aug 29, 2026, 5:49 PM","Aug 29, 2026, 6:14 PM",Bicep Curl (Barbell),,0,failure,35.0,11.0,
+Arms,"Aug 29, 2026, 5:49 PM","Aug 29, 2026, 6:14 PM",Triceps Pushdown,0.0,0,failure,70.0,15.0,
+Arms,"Aug 29, 2026, 5:49 PM","Aug 29, 2026, 6:14 PM",Triceps Extension (Dumbbell),0.0,0,failure,15.0,13.0,10.0
+Legs,"Aug 26, 2026, 6:33 PM","Aug 26, 2026, 7:01 PM",Leg Extension (Machine),0.0,0,failure,100.0,23.0,10.0
+Legs,"Aug 26, 2026, 6:33 PM","Aug 26, 2026, 7:01 PM",Hack Squat (Machine),0.0,0,failure,40.0,9.0,
+Legs,"Aug 26, 2026, 6:33 PM","Aug 26, 2026, 7:01 PM",Seated Leg Curl (Machine),,0,failure,95.0,26.0,10.0
+Legs,"Aug 26, 2026, 6:33 PM","Aug 26, 2026, 7:01 PM",Seated Calf Raise,,0,failure,65.0,12.0,10.0
+Chest and Back 🐯🐅,"Aug 22, 2026, 5:51 PM","Aug 22, 2026, 6:15 PM",Chest Fly (Machine),0.0,0,failure,80.0,7.0,10.0
+Chest and Back 🐯🐅,"Aug 22, 2026, 5:51 PM","Aug 22, 2026, 6:15 PM",Incline Bench Press (Smith Machine),0.0,0,failure,55.0,12.0,10.0
+Chest and Back 🐯🐅,"Aug 22, 2026, 5:51 PM","Aug 22, 2026, 6:15 PM",Reverse Grip Lat Pulldown (Cable),,0,failure,80.0,15.0,10.0
+Chest and Back 🐯🐅,"Aug 22, 2026, 5:51 PM","Aug 22, 2026, 6:15 PM",Seated Cable Row - V Grip (Cable),,0,failure,70.0,12.0,10.0
+Legs,"Aug 19, 2026, 5:56 PM","Aug 19, 2026, 6:22 PM",Leg Extension (Machine),0.0,0,failure,100.0,22.0,10.0
+Legs,"Aug 19, 2026, 5:56 PM","Aug 19, 2026, 6:22 PM",Hack Squat (Machine),0.0,0,failure,35.0,11.0,10.0
+Legs,"Aug 19, 2026, 5:56 PM","Aug 19, 2026, 6:22 PM",Seated Leg Curl (Machine),,0,failure,90.0,22.0,10.0
+Legs,"Aug 19, 2026, 5:56 PM","Aug 19, 2026, 6:22 PM",Seated Calf Raise,,0,failure,60.0,15.0,10.0
+Arms at a New Gym,"Aug 12, 2026, 5:59 PM","Aug 12, 2026, 6:27 PM",Lateral Raise (Dumbbell),,0,failure,30.0,11.0,10.0
+Arms at a New Gym,"Aug 12, 2026, 5:59 PM","Aug 12, 2026, 6:27 PM",Rear Delt Reverse Fly (Machine),,0,failure,80.0,10.0,10.0
+Arms at a New Gym,"Aug 12, 2026, 5:59 PM","Aug 12, 2026, 6:27 PM",Bicep Curl (Barbell),,0,failure,30.0,17.0,10.0
+Arms at a New Gym,"Aug 12, 2026, 5:59 PM","Aug 12, 2026, 6:27 PM",Triceps Pushdown,0.0,0,failure,70.0,15.0,10.0
+Arms at a New Gym,"Aug 12, 2026, 5:59 PM","Aug 12, 2026, 6:27 PM",Triceps Dip,0.0,0,failure,,15.0,10.0
+Legs,"Jul 27, 2026, 6:09 PM","Jul 27, 2026, 6:28 PM",Single Leg Extensions,0.0,0,failure,80.0,9.0,10.0
+Legs,"Jul 27, 2026, 6:09 PM","Jul 27, 2026, 6:28 PM",Squat (Machine),0.0,0,failure,160.0,11.0,10.0
+Legs,"Jul 27, 2026, 6:09 PM","Jul 27, 2026, 6:28 PM",Calf Press (Machine),,0,failure,245.0,43.0,10.0
+Chest and Back 🐯🐅,"Jul 21, 2026, 6:36 PM","Jul 21, 2026, 7:01 PM",Chest Fly (Machine),0.0,0,failure,80.0,7.0,10.0
+Chest and Back 🐯🐅,"Jul 21, 2026, 6:36 PM","Jul 21, 2026, 7:01 PM",Incline Bench Press (Dumbbell),0.0,0,failure,50.0,6.0,10.0
+Chest and Back 🐯🐅,"Jul 21, 2026, 6:36 PM","Jul 21, 2026, 7:01 PM",Iso-Lateral Low Row,,0,failure,115.0,11.0,10.0
+Chest and Back 🐯🐅,"Jul 21, 2026, 6:36 PM","Jul 21, 2026, 7:01 PM",Reverse Grip Lat Pulldown (Cable),,0,failure,80.0,14.0,10.0
+Legs,"Jul 17, 2026, 6:19 PM","Jul 17, 2026, 6:41 PM",Single Leg Extensions,0.0,0,failure,75.0,9.0,10.0
+Legs,"Jul 17, 2026, 6:19 PM","Jul 17, 2026, 6:41 PM",Leg Press (Machine),0.0,0,failure,177.5,16.0,10.0
+Legs,"Jul 17, 2026, 6:19 PM","Jul 17, 2026, 6:41 PM",Lying Leg Curl (Machine),,0,failure,80.0,15.0,10.0
+Legs,"Jul 17, 2026, 6:19 PM","Jul 17, 2026, 6:41 PM",Calf Press (Machine),,0,failure,230.0,53.0,10.0
+Arms,"Jul 14, 2026, 6:20 PM","Jul 14, 2026, 6:46 PM",Shoulder Press (Machine Plates),,0,failure,60.0,7.0,10.0
+Arms,"Jul 14, 2026, 6:20 PM","Jul 14, 2026, 6:46 PM",Rear Delt Reverse Fly (Dumbbell),,0,failure,25.0,15.0,10.0
+Arms,"Jul 14, 2026, 6:20 PM","Jul 14, 2026, 6:46 PM",Bicep Curl (Barbell),,0,failure,35.0,9.0,10.0
+Arms,"Jul 14, 2026, 6:20 PM","Jul 14, 2026, 6:46 PM",Triceps Pushdown,0.0,0,failure,70.0,15.0,10.0
+Arms,"Jul 14, 2026, 6:20 PM","Jul 14, 2026, 6:46 PM",Triceps Dip (Weighted),0.0,0,failure,20.0,6.0,10.0
+Legs,"Jul 11, 2026, 6:10 PM","Jul 11, 2026, 6:33 PM",Single Leg Extensions,0.0,0,failure,70.0,10.0,10.0
+Legs,"Jul 11, 2026, 6:10 PM","Jul 11, 2026, 6:33 PM",Squat (Machine),0.0,0,failure,140.0,14.0,10.0
+Legs,"Jul 11, 2026, 6:10 PM","Jul 11, 2026, 6:33 PM",Lying Leg Curl (Machine),,0,failure,80.0,12.0,10.0
+Legs,"Jul 11, 2026, 6:10 PM","Jul 11, 2026, 6:33 PM",Calf Press (Machine),,0,failure,230.0,48.0,10.0
+Chest and Back,"Jul 4, 2026, 7:02 PM","Jul 4, 2026, 7:25 PM",Chest Fly (Machine),0.0,0,failure,80.0,7.0,10.0
+Chest and Back,"Jul 4, 2026, 7:02 PM","Jul 4, 2026, 7:25 PM",Incline Bench Press (Dumbbell),0.0,0,failure,50.0,6.0,10.0
+Chest and Back,"Jul 4, 2026, 7:02 PM","Jul 4, 2026, 7:25 PM",Iso-Lateral Low Row,,0,failure,115.0,10.0,10.0
+Chest and Back,"Jul 4, 2026, 7:02 PM","Jul 4, 2026, 7:25 PM",Reverse Grip Lat Pulldown (Cable),,0,failure,80.0,13.0,10.0
+Legs,"Jun 26, 2026, 6:23 PM","Jun 26, 2026, 6:45 PM",Single Leg Extensions,0.0,0,failure,70.0,9.0,10.0
+Legs,"Jun 26, 2026, 6:23 PM","Jun 26, 2026, 6:45 PM",Leg Press (Machine),0.0,0,failure,177.5,12.0,10.0
+Legs,"Jun 26, 2026, 6:23 PM","Jun 26, 2026, 6:45 PM",Lying Leg Curl (Machine),,0,failure,80.0,12.0,10.0
+Legs,"Jun 26, 2026, 6:23 PM","Jun 26, 2026, 6:45 PM",Calf Press (Machine),,0,failure,227.5,49.0,10.0
+Arms,"Jun 23, 2026, 6:24 PM","Jun 23, 2026, 6:51 PM",Shoulder Press (Machine Plates),,0,failure,50.0,11.0,10.0
+Arms,"Jun 23, 2026, 6:24 PM","Jun 23, 2026, 6:51 PM",Rear Delt Reverse Fly (Machine),,0,failure,80.0,10.0,10.0
+Arms,"Jun 23, 2026, 6:24 PM","Jun 23, 2026, 6:51 PM",Bicep Curl (Barbell),,0,failure,35.0,9.0,10.0
+Arms,"Jun 23, 2026, 6:24 PM","Jun 23, 2026, 6:51 PM",Triceps Pushdown,0.0,0,failure,70.0,15.0,10.0
+Arms,"Jun 23, 2026, 6:24 PM","Jun 23, 2026, 6:51 PM",Triceps Dip (Weighted),0.0,0,failure,15.0,7.0,10.0
+Legs,"Jun 19, 2026, 6:54 PM","Jun 19, 2026, 7:17 PM",Single Leg Extensions,0.0,0,failure,50.0,14.0,10.0
+Legs,"Jun 19, 2026, 6:54 PM","Jun 19, 2026, 7:17 PM",Squat (Machine),0.0,0,failure,140.0,14.0,10.0
+Legs,"Jun 19, 2026, 6:54 PM","Jun 19, 2026, 7:17 PM",Lying Leg Curl (Machine),,0,failure,80.0,11.0,10.0
+Legs,"Jun 19, 2026, 6:54 PM","Jun 19, 2026, 7:17 PM",Calf Press (Machine),,0,failure,205.0,51.0,10.0
+Chest and Back 🐯🐅,"Jun 16, 2026, 6:20 PM","Jun 16, 2026, 6:41 PM",Chest Fly (Machine),0.0,0,failure,80.0,7.0,10.0
+Chest and Back 🐯🐅,"Jun 16, 2026, 6:20 PM","Jun 16, 2026, 6:41 PM",Incline Bench Press (Dumbbell),0.0,0,failure,50.0,6.0,10.0
+Chest and Back 🐯🐅,"Jun 16, 2026, 6:20 PM","Jun 16, 2026, 6:41 PM",Reverse Grip Lat Pulldown (Cable),,0,failure,80.0,9.0,10.0
+Chest and Back 🐯🐅,"Jun 16, 2026, 6:20 PM","Jun 16, 2026, 6:41 PM",Iso-Lateral Low Row,,0,failure,115.0,8.0,10.0
+Legs,"Jun 12, 2026, 6:53 PM","Jun 12, 2026, 7:14 PM",Leg Extension (Machine),0.0,0,failure,80.0,40.0,10.0
+Legs,"Jun 12, 2026, 6:53 PM","Jun 12, 2026, 7:14 PM",Leg Press (Machine),0.0,0,failure,175.0,16.0,10.0
+Legs,"Jun 12, 2026, 6:53 PM","Jun 12, 2026, 7:14 PM",Calf Press (Machine),,0,failure,200.0,52.0,10.0
+Arms,"Jun 9, 2026, 6:35 PM","Jun 9, 2026, 6:58 PM",Shoulder Press (Machine Plates),,0,failure,45.0,11.0,10.0
+Arms,"Jun 9, 2026, 6:35 PM","Jun 9, 2026, 6:58 PM",Rear Delt Reverse Fly (Machine),,0,failure,80.0,10.0,10.0
+Arms,"Jun 9, 2026, 6:35 PM","Jun 9, 2026, 6:58 PM",Bicep Curl (Barbell),,0,failure,30.0,15.0,
+Arms,"Jun 9, 2026, 6:35 PM","Jun 9, 2026, 6:58 PM",Triceps Pushdown,0.0,0,failure,70.0,15.0,
+Arms,"Jun 9, 2026, 6:35 PM","Jun 9, 2026, 6:58 PM",Triceps Dip (Weighted),0.0,0,failure,15.0,6.0,10.0
+Legs,"Jun 5, 2026, 6:46 PM","Jun 5, 2026, 7:12 PM",Leg Extension (Machine),0.0,0,failure,80.0,38.0,10.0
+Legs,"Jun 5, 2026, 6:46 PM","Jun 5, 2026, 7:12 PM",Squat (Machine),0.0,0,failure,130.0,15.0,10.0
+Legs,"Jun 5, 2026, 6:46 PM","Jun 5, 2026, 7:12 PM",Lying Leg Curl (Machine),,0,failure,80.0,11.0,10.0
+Legs,"Jun 5, 2026, 6:46 PM","Jun 5, 2026, 7:12 PM",Calf Press (Machine),,0,failure,200.0,50.0,10.0
+Chest and Back,"Jun 2, 2026, 6:57 PM","Jun 2, 2026, 7:23 PM",Chest Fly (Machine),0.0,0,failure,80.0,7.0,10.0
+Chest and Back,"Jun 2, 2026, 6:57 PM","Jun 2, 2026, 7:23 PM",Incline Bench Press (Smith Machine),0.0,0,failure,55.0,6.0,10.0
+Chest and Back,"Jun 2, 2026, 6:57 PM","Jun 2, 2026, 7:23 PM",Reverse Grip Lat Pulldown (Cable),,0,failure,80.0,9.0,10.0
+Chest and Back,"Jun 2, 2026, 6:57 PM","Jun 2, 2026, 7:23 PM",Iso-Lateral Low Row,,0,failure,110.0,8.0,10.0
+Legs,"May 29, 2026, 6:48 PM","May 29, 2026, 7:07 PM",Leg Extension (Machine),0.0,0,failure,80.0,37.0,10.0
+Legs,"May 29, 2026, 6:48 PM","May 29, 2026, 7:07 PM",Leg Press (Machine),0.0,0,failure,175.0,16.0,10.0
+Legs,"May 29, 2026, 6:48 PM","May 29, 2026, 7:07 PM",Calf Press (Machine),,0,failure,200.0,47.0,10.0
+Arms,"May 26, 2026, 6:29 PM","May 26, 2026, 6:56 PM",Shoulder Press (Machine Plates),,0,failure,35.0,16.0,10.0
+Arms,"May 26, 2026, 6:29 PM","May 26, 2026, 6:56 PM",Rear Delt Reverse Fly (Machine),,0,failure,80.0,9.0,10.0
+Arms,"May 26, 2026, 6:29 PM","May 26, 2026, 6:56 PM",Bicep Curl (Barbell),,0,failure,30.0,14.0,10.0
+Arms,"May 26, 2026, 6:29 PM","May 26, 2026, 6:56 PM",Triceps Pushdown,0.0,0,failure,70.0,15.0,10.0
+Arms,"May 26, 2026, 6:29 PM","May 26, 2026, 6:56 PM",Triceps Dip (Weighted),0.0,0,failure,15.0,4.0,10.0
+Leg day 2 🐯🐅,"May 22, 2026, 6:34 PM","May 22, 2026, 6:52 PM",Leg Extension (Machine),0.0,0,failure,80.0,36.0,10.0
+Leg day 2 🐯🐅,"May 22, 2026, 6:34 PM","May 22, 2026, 6:52 PM",Squat (Machine),0.0,0,failure,120.0,15.0,10.0
+Leg day 2 🐯🐅,"May 22, 2026, 6:34 PM","May 22, 2026, 6:52 PM",Calf Press (Machine),,0,failure,200.0,44.0,10.0
+Chest and Back,"May 18, 2026, 6:25 PM","May 18, 2026, 6:47 PM",Chest Fly (Machine),0.0,0,failure,80.0,7.0,10.0
+Chest and Back,"May 18, 2026, 6:25 PM","May 18, 2026, 6:47 PM",Incline Bench Press (Dumbbell),0.0,0,failure,50.0,6.0,10.0
+Chest and Back,"May 18, 2026, 6:25 PM","May 18, 2026, 6:47 PM",Reverse Grip Lat Pulldown (Cable),,0,failure,80.0,9.0,10.0
+Chest and Back,"May 18, 2026, 6:25 PM","May 18, 2026, 6:47 PM",Iso-Lateral Low Row,,0,failure,105.0,7.0,10.0
+Chest and Back,"May 18, 2026, 6:25 PM","May 18, 2026, 6:47 PM",Deadlift (Barbell),,0,failure,110.0,6.0,10.0
+Legs,"May 13, 2026, 6:46 PM","May 13, 2026, 7:04 PM",Leg Extension (Machine),0.0,0,failure,80.0,33.0,10.0
+Legs,"May 13, 2026, 6:46 PM","May 13, 2026, 7:04 PM",Leg Press (Machine),0.0,0,failure,175.0,15.0,10.0
+Legs,"May 13, 2026, 6:46 PM","May 13, 2026, 7:04 PM",Calf Press (Machine),,0,failure,195.0,37.0,10.0
+Arms,"May 5, 2026, 6:54 PM","May 5, 2026, 7:16 PM",Lateral Raise (Dumbbell),,0,failure,30.0,10.0,10.0
+Arms,"May 5, 2026, 6:54 PM","May 5, 2026, 7:16 PM",Rear Delt Reverse Fly (Machine),,0,failure,80.0,8.0,10.0
+Arms,"May 5, 2026, 6:54 PM","May 5, 2026, 7:16 PM",Bicep Curl (Barbell),,0,failure,30.0,12.0,9.0
+Arms,"May 5, 2026, 6:54 PM","May 5, 2026, 7:16 PM",Triceps Pushdown,0.0,0,failure,75.0,8.0,10.0
+Arms,"May 5, 2026, 6:54 PM","May 5, 2026, 7:16 PM",Triceps Dip (Weighted),0.0,0,failure,15.0,4.0,10.0
+Leg day 2 🐯🐅,"May 1, 2026, 6:47 PM","May 1, 2026, 7:11 PM",Leg Extension (Machine),0.0,0,failure,80.0,32.0,10.0
+Leg day 2 🐯🐅,"May 1, 2026, 6:47 PM","May 1, 2026, 7:11 PM",Squat (Machine),0.0,0,failure,100.0,18.0,10.0
+Leg day 2 🐯🐅,"May 1, 2026, 6:47 PM","May 1, 2026, 7:11 PM",Calf Press (Machine),,0,failure,185.0,39.0,10.0
+Chest and Back,"Apr 25, 2026, 6:28 PM","Apr 25, 2026, 6:49 PM",Chest Fly (Machine),0.0,0,failure,80.0,7.0,10.0
+Chest and Back,"Apr 25, 2026, 6:28 PM","Apr 25, 2026, 6:49 PM",Incline Bench Press (Dumbbell),0.0,0,failure,50.0,5.0,10.0
+Chest and Back,"Apr 25, 2026, 6:28 PM","Apr 25, 2026, 6:49 PM",Reverse Grip Lat Pulldown (Cable),,0,failure,80.0,7.0,10.0
+Chest and Back,"Apr 25, 2026, 6:28 PM","Apr 25, 2026, 6:49 PM",Iso-Lateral Low Row,,0,failure,100.0,8.0,10.0
+Legs,"Apr 20, 2026, 6:13 PM","Apr 20, 2026, 6:32 PM",Leg Extension (Machine),0.0,0,failure,80.0,31.0,10.0
+Legs,"Apr 20, 2026, 6:13 PM","Apr 20, 2026, 6:32 PM",Leg Press (Machine),0.0,0,failure,170.0,15.0,10.0
+Legs,"Apr 20, 2026, 6:13 PM","Apr 20, 2026, 6:32 PM",Lying Leg Curl (Machine),,0,failure,80.0,10.0,10.0
+Legs,"Apr 20, 2026, 6:13 PM","Apr 20, 2026, 6:32 PM",Calf Press (Machine),,0,failure,180.0,43.0,10.0
+Arms,"Apr 16, 2026, 6:45 PM","Apr 16, 2026, 7:07 PM",Lateral Raise (Dumbbell),,0,failure,30.0,8.0,10.0
+Arms,"Apr 16, 2026, 6:45 PM","Apr 16, 2026, 7:07 PM",Rear Delt Reverse Fly (Machine),,0,failure,80.0,7.0,10.0
+Arms,"Apr 16, 2026, 6:45 PM","Apr 16, 2026, 7:07 PM",Bicep Curl (Barbell),,0,failure,35.0,8.0,10.0
+Arms,"Apr 16, 2026, 6:45 PM","Apr 16, 2026, 7:07 PM",Triceps Pushdown,0.0,0,failure,70.0,9.0,10.0
+Arms,"Apr 16, 2026, 6:45 PM","Apr 16, 2026, 7:07 PM",Triceps Dip (Weighted),0.0,0,failure,15.0,4.0,10.0
+Legs,"Apr 8, 2026, 6:35 PM","Apr 8, 2026, 6:52 PM",Leg Extension (Machine),0.0,0,failure,80.0,30.0,10.0
+Legs,"Apr 8, 2026, 6:35 PM","Apr 8, 2026, 6:52 PM",Squat (Barbell),0.0,0,failure,85.0,7.0,10.0
+Legs,"Apr 8, 2026, 6:35 PM","Apr 8, 2026, 6:52 PM",Calf Press (Machine),,0,failure,175.0,36.0,10.0
+Chest and Back 🐯🐅,"Apr 4, 2026, 7:37 PM","Apr 4, 2026, 8:05 PM",Chest Fly (Machine),0.0,0,failure,75.0,9.0,10.0
+Chest and Back 🐯🐅,"Apr 4, 2026, 7:37 PM","Apr 4, 2026, 8:05 PM",Incline Bench Press (Dumbbell),0.0,0,failure,40.0,7.0,10.0
+Chest and Back 🐯🐅,"Apr 4, 2026, 7:37 PM","Apr 4, 2026, 8:05 PM",Reverse Grip Lat Pulldown (Cable),,0,failure,80.0,6.0,10.0
+Chest and Back 🐯🐅,"Apr 4, 2026, 7:37 PM","Apr 4, 2026, 8:05 PM",Iso-Lateral Low Row,,0,failure,100.0,7.0,10.0
+Legs,"Apr 1, 2026, 7:02 PM","Apr 1, 2026, 7:21 PM",Leg Extension (Machine),0.0,0,failure,80.0,30.0,10.0
+Legs,"Apr 1, 2026, 7:02 PM","Apr 1, 2026, 7:21 PM",Leg Press (Machine),0.0,0,failure,165.0,8.0,10.0
+Legs,"Apr 1, 2026, 7:02 PM","Apr 1, 2026, 7:21 PM",Calf Press (Machine),,0,failure,175.0,29.0,10.0
+Arms,"Mar 28, 2026, 6:55 PM","Mar 28, 2026, 7:14 PM",Lateral Raise (Dumbbell),,0,failure,30.0,7.0,10.0
+Arms,"Mar 28, 2026, 6:55 PM","Mar 28, 2026, 7:14 PM",Rear Delt Reverse Fly (Machine),,0,failure,75.0,8.0,10.0
+Arms,"Mar 28, 2026, 6:55 PM","Mar 28, 2026, 7:14 PM",Bicep Curl (Barbell),,0,failure,35.0,7.0,10.0
+Arms,"Mar 28, 2026, 6:55 PM","Mar 28, 2026, 7:14 PM",Triceps Pushdown,0.0,0,failure,65.0,15.0,10.0
+Arms,"Mar 28, 2026, 6:55 PM","Mar 28, 2026, 7:14 PM",Triceps Dip (Weighted),0.0,0,failure,15.0,4.0,10.0
+Leg day 2 🐯🐅,"Mar 25, 2026, 6:58 PM","Mar 25, 2026, 7:16 PM",Leg Extension (Machine),0.0,0,failure,80.0,30.0,10.0
+Leg day 2 🐯🐅,"Mar 25, 2026, 6:58 PM","Mar 25, 2026, 7:16 PM",Squat (Barbell),0.0,0,failure,85.0,7.0,10.0
+Leg day 2 🐯🐅,"Mar 25, 2026, 6:58 PM","Mar 25, 2026, 7:16 PM",Calf Press (Machine),,0,failure,170.0,31.0,10.0
+Chest and Back 🐯🐅,"Mar 21, 2026, 7:03 PM","Mar 21, 2026, 7:25 PM",Chest Fly (Machine),0.0,0,failure,75.0,9.0,10.0
+Chest and Back 🐯🐅,"Mar 21, 2026, 7:03 PM","Mar 21, 2026, 7:25 PM",Incline Bench Press (Dumbbell),0.0,0,failure,40.0,6.0,10.0
+Chest and Back 🐯🐅,"Mar 21, 2026, 7:03 PM","Mar 21, 2026, 7:25 PM",Reverse Grip Lat Pulldown (Cable),,0,failure,75.0,9.0,10.0
+Chest and Back 🐯🐅,"Mar 21, 2026, 7:03 PM","Mar 21, 2026, 7:25 PM",Iso-Lateral Low Row,,0,failure,95.0,8.0,10.0
+Legs and Data analysis for my lifts,"Mar 18, 2026, 6:17 PM","Mar 18, 2026, 6:39 PM",Leg Extension (Machine),0.0,0,failure,80.0,25.0,6.0
+Legs and Data analysis for my lifts,"Mar 18, 2026, 6:17 PM","Mar 18, 2026, 6:39 PM",Leg Press (Machine),0.0,0,failure,160.0,9.0,10.0
+Legs and Data analysis for my lifts,"Mar 18, 2026, 6:17 PM","Mar 18, 2026, 6:39 PM",Lying Leg Curl (Machine),,0,failure,80.0,10.0,10.0
+Legs and Data analysis for my lifts,"Mar 18, 2026, 6:17 PM","Mar 18, 2026, 6:39 PM",Calf Press (Machine),,0,failure,170.0,25.0,10.0
+Arms,"Mar 12, 2026, 6:55 PM","Mar 12, 2026, 7:21 PM",Lateral Raise (Dumbbell),,0,failure,25.0,13.0,10.0
+Arms,"Mar 12, 2026, 6:55 PM","Mar 12, 2026, 7:21 PM",Rear Delt Reverse Fly (Machine),,0,failure,75.0,7.0,10.0
+Arms,"Mar 12, 2026, 6:55 PM","Mar 12, 2026, 7:21 PM",Bicep Curl (Barbell),,0,failure,35.0,6.0,10.0
+Arms,"Mar 12, 2026, 6:55 PM","Mar 12, 2026, 7:21 PM",Triceps Pushdown,0.0,0,failure,75.0,7.0,10.0
+Arms,"Mar 12, 2026, 6:55 PM","Mar 12, 2026, 7:21 PM",Triceps Dip (Weighted),0.0,0,failure,10.0,5.0,10.0
+Leg day 2 🐯🐅,"Mar 9, 2026, 5:58 PM","Mar 9, 2026, 6:15 PM",Leg Extension (Machine),0.0,0,failure,80.0,25.0,6.0
+Leg day 2 🐯🐅,"Mar 9, 2026, 5:58 PM","Mar 9, 2026, 6:15 PM",Squat (Barbell),0.0,0,failure,75.0,10.0,10.0
+Leg day 2 🐯🐅,"Mar 9, 2026, 5:58 PM","Mar 9, 2026, 6:15 PM",Calf Press (Machine),,0,failure,150.0,29.0,10.0
+Chest and Back 🐯🐅,"Mar 5, 2026, 6:24 PM","Mar 5, 2026, 7:00 PM",Chest Fly (Machine),0.0,0,failure,75.0,7.0,10.0
+Chest and Back 🐯🐅,"Mar 5, 2026, 6:24 PM","Mar 5, 2026, 7:00 PM",Incline Bench Press (Smith Machine),0.0,0,failure,55.0,3.0,10.0
+Chest and Back 🐯🐅,"Mar 5, 2026, 6:24 PM","Mar 5, 2026, 7:00 PM",Reverse Grip Lat Pulldown (Cable),,0,failure,75.0,8.0,10.0
+Chest and Back 🐯🐅,"Mar 5, 2026, 6:24 PM","Mar 5, 2026, 7:00 PM",Iso-Lateral Low Row,,0,failure,90.0,8.0,10.0
+Chest and Back 🐯🐅,"Mar 5, 2026, 6:24 PM","Mar 5, 2026, 7:00 PM",Deadlift (Barbell),,0,failure,110.0,5.0,10.0
+Legs,"Mar 2, 2026, 6:47 PM","Mar 2, 2026, 7:14 PM",Leg Extension (Machine),0.0,0,failure,80.0,25.0,7.5
+Legs,"Mar 2, 2026, 6:47 PM","Mar 2, 2026, 7:14 PM",Leg Press (Machine),0.0,0,failure,152.5,9.0,10.0
+Legs,"Mar 2, 2026, 6:47 PM","Mar 2, 2026, 7:14 PM",Lying Leg Curl (Machine),,0,failure,80.0,8.0,10.0
+Legs,"Mar 2, 2026, 6:47 PM","Mar 2, 2026, 7:14 PM",Calf Press (Machine),,0,failure,145.0,27.0,10.0
+Arms,"Feb 26, 2026, 6:25 PM","Feb 26, 2026, 6:57 PM",Lateral Raise (Dumbbell),,0,failure,20.0,18.0,10.0
+Arms,"Feb 26, 2026, 6:25 PM","Feb 26, 2026, 6:57 PM",Rear Delt Reverse Fly (Machine),,0,failure,70.0,8.0,10.0
+Arms,"Feb 26, 2026, 6:25 PM","Feb 26, 2026, 6:57 PM",Bicep Curl (Barbell),,0,failure,35.0,4.0,10.0
+Arms,"Feb 26, 2026, 6:25 PM","Feb 26, 2026, 6:57 PM",Triceps Pushdown,0.0,0,failure,70.0,8.0,10.0
+Arms,"Feb 26, 2026, 6:25 PM","Feb 26, 2026, 6:57 PM",Triceps Dip (Weighted),0.0,0,failure,10.0,3.0,10.0
+Leg day 2 🐯🐅,"Feb 23, 2026, 6:17 PM","Feb 23, 2026, 6:38 PM",Leg Extension (Machine),0.0,0,failure,80.0,24.0,10.0
+Leg day 2 🐯🐅,"Feb 23, 2026, 6:17 PM","Feb 23, 2026, 6:38 PM",Squat (Barbell),0.0,0,failure,75.0,6.0,10.0
+Leg day 2 🐯🐅,"Feb 23, 2026, 6:17 PM","Feb 23, 2026, 6:38 PM",Calf Press (Machine),,0,failure,140.0,29.0,10.0
+Chest and Back 🐯🐅,"Feb 19, 2026, 6:36 PM","Feb 19, 2026, 7:11 PM",Chest Fly (Machine),0.0,0,failure,70.0,8.0,10.0
+Chest and Back 🐯🐅,"Feb 19, 2026, 6:36 PM","Feb 19, 2026, 7:11 PM",Incline Bench Press (Smith Machine),0.0,0,failure,50.0,6.0,10.0
+Chest and Back 🐯🐅,"Feb 19, 2026, 6:36 PM","Feb 19, 2026, 7:11 PM",Iso-Lateral Low Row,1.0,0,failure,85.0,9.0,10.0
+Chest and Back 🐯🐅,"Feb 19, 2026, 6:36 PM","Feb 19, 2026, 7:11 PM",Reverse Grip Lat Pulldown (Cable),1.0,0,failure,75.0,7.0,10.0
+Chest and Back 🐯🐅,"Feb 19, 2026, 6:36 PM","Feb 19, 2026, 7:11 PM",Deadlift (Barbell),,0,normal,95.0,8.0,10.0
+Legs 🦵🏾🐯🐅,"Feb 16, 2026, 6:32 PM","Feb 16, 2026, 7:00 PM",Leg Extension (Machine),0.0,0,failure,80.0,24.0,10.0
+Legs 🦵🏾🐯🐅,"Feb 16, 2026, 6:32 PM","Feb 16, 2026, 7:00 PM",Leg Press (Machine),0.0,0,failure,125.0,19.0,10.0
+Legs 🦵🏾🐯🐅,"Feb 16, 2026, 6:32 PM","Feb 16, 2026, 7:00 PM",Lying Leg Curl (Machine),,0,failure,80.0,8.0,10.0
+Legs 🦵🏾🐯🐅,"Feb 16, 2026, 6:32 PM","Feb 16, 2026, 7:00 PM",Calf Press (Machine),,0,failure,125.0,31.0,10.0
+Arms 🐅🐯,"Feb 12, 2026, 6:48 PM","Feb 12, 2026, 7:17 PM",Lateral Raise (Dumbbell),,0,failure,25.0,9.0,10.0
+Arms 🐅🐯,"Feb 12, 2026, 6:48 PM","Feb 12, 2026, 7:17 PM",Rear Delt Reverse Fly (Machine),,0,failure,70.0,8.0,10.0
+Arms 🐅🐯,"Feb 12, 2026, 6:48 PM","Feb 12, 2026, 7:17 PM",Preacher Curl (Barbell),,0,failure,25.0,10.0,10.0
+Arms 🐅🐯,"Feb 12, 2026, 6:48 PM","Feb 12, 2026, 7:17 PM",Triceps Pushdown,0.0,0,failure,65.0,11.0,10.0
+Arms 🐅🐯,"Feb 12, 2026, 6:48 PM","Feb 12, 2026, 7:17 PM",Triceps Dip (Weighted),0.0,0,failure,5.0,5.0,10.0
+Legs 🦵🏾 🐯🐅,"Feb 10, 2026, 6:24 PM","Feb 10, 2026, 6:50 PM",Leg Extension (Machine),0.0,0,failure,80.0,25.0,10.0
+Legs 🦵🏾 🐯🐅,"Feb 10, 2026, 6:24 PM","Feb 10, 2026, 6:50 PM",Leg Press (Machine),0.0,0,failure,120.0,18.0,10.0
+Legs 🦵🏾 🐯🐅,"Feb 10, 2026, 6:24 PM","Feb 10, 2026, 6:50 PM",Lying Leg Curl (Machine),,0,failure,80.0,8.0,10.0
+Legs 🦵🏾 🐯🐅,"Feb 10, 2026, 6:24 PM","Feb 10, 2026, 6:50 PM",Calf Press (Machine),,0,failure,135.0,25.0,10.0
+Chest and Back 🏋🏾‍♀️🐯🐅,"Feb 7, 2026, 4:52 PM","Feb 7, 2026, 5:22 PM",Chest Fly (Machine),0.0,0,failure,65.0,9.0,10.0
+Chest and Back 🏋🏾‍♀️🐯🐅,"Feb 7, 2026, 4:52 PM","Feb 7, 2026, 5:22 PM",Incline Bench Press (Smith Machine),0.0,0,failure,50.0,5.0,10.0
+Chest and Back 🏋🏾‍♀️🐯🐅,"Feb 7, 2026, 4:52 PM","Feb 7, 2026, 5:22 PM",Reverse Grip Lat Pulldown (Cable),,0,failure,70.0,11.0,10.0
+Chest and Back 🏋🏾‍♀️🐯🐅,"Feb 7, 2026, 4:52 PM","Feb 7, 2026, 5:22 PM",Iso-Lateral Low Row,,0,failure,80.0,11.0,10.0
+Legs,"Feb 4, 2026, 6:32 PM","Feb 4, 2026, 7:06 PM",Leg Extension (Machine),0.0,0,failure,80.0,25.0,10.0
+Legs,"Feb 4, 2026, 6:32 PM","Feb 4, 2026, 7:06 PM",Leg Press (Machine),0.0,0,failure,150.0,10.0,10.0
+Legs,"Feb 4, 2026, 6:32 PM","Feb 4, 2026, 7:06 PM",Lying Leg Curl (Machine),,0,failure,80.0,8.0,10.0
+Legs,"Feb 4, 2026, 6:32 PM","Feb 4, 2026, 7:06 PM",Standing Calf Raise (Smith),,0,failure,50.0,25.0,10.0
+Arms 💪🏾,"Feb 2, 2026, 6:10 PM","Feb 2, 2026, 6:38 PM",Lateral Raise (Dumbbell),,0,failure,25.0,9.0,10.0
+Arms 💪🏾,"Feb 2, 2026, 6:10 PM","Feb 2, 2026, 6:38 PM",Rear Delt Reverse Fly (Machine),,0,failure,65.0,10.0,10.0
+Arms 💪🏾,"Feb 2, 2026, 6:10 PM","Feb 2, 2026, 6:38 PM",Preacher Curl (Barbell),,0,failure,30.0,6.0,10.0
+Arms 💪🏾,"Feb 2, 2026, 6:10 PM","Feb 2, 2026, 6:38 PM",Triceps Pushdown,0.0,0,failure,65.0,10.0,10.0
+Arms 💪🏾,"Feb 2, 2026, 6:10 PM","Feb 2, 2026, 6:38 PM",Triceps Dip (Weighted),0.0,0,failure,5.0,4.0,10.0
+Legs,"Jan 30, 2026, 6:14 PM","Jan 30, 2026, 6:39 PM",Leg Extension (Machine),0.0,0,failure,80.0,25.0,10.0
+Legs,"Jan 30, 2026, 6:14 PM","Jan 30, 2026, 6:39 PM",Leg Press (Machine),0.0,0,failure,150.0,9.0,10.0
+Legs,"Jan 30, 2026, 6:14 PM","Jan 30, 2026, 6:39 PM",Lying Leg Curl (Machine),,0,failure,80.0,6.0,10.0
+Legs,"Jan 30, 2026, 6:14 PM","Jan 30, 2026, 6:39 PM",Calf Press (Machine),,0,failure,130.0,23.0,10.0
+Chest and Back,"Jan 26, 2026, 5:50 PM","Jan 26, 2026, 6:15 PM",Chest Fly (Machine),0.0,0,failure,65.0,8.0,10.0
+Chest and Back,"Jan 26, 2026, 5:50 PM","Jan 26, 2026, 6:15 PM",Incline Bench Press (Smith Machine),0.0,0,failure,45.0,7.0,10.0
+Chest and Back,"Jan 26, 2026, 5:50 PM","Jan 26, 2026, 6:15 PM",Reverse Grip Lat Pulldown (Cable),,0,failure,70.0,9.0,
+Chest and Back,"Jan 26, 2026, 5:50 PM","Jan 26, 2026, 6:15 PM",Iso-Lateral Low Row,,0,failure,75.0,9.0,10.0
+Legs,"Jan 21, 2026, 6:12 PM","Jan 21, 2026, 6:45 PM",Leg Extension (Machine),0.0,0,failure,80.0,24.0,10.0
+Legs,"Jan 21, 2026, 6:12 PM","Jan 21, 2026, 6:45 PM",Leg Press (Machine),0.0,0,failure,145.0,10.0,10.0
+Legs,"Jan 21, 2026, 6:12 PM","Jan 21, 2026, 6:45 PM",Lying Leg Curl (Machine),,0,failure,70.0,14.0,10.0
+Legs,"Jan 21, 2026, 6:12 PM","Jan 21, 2026, 6:45 PM",Calf Press (Machine),,0,failure,125.0,18.0,10.0
+Arms,"Jan 19, 2026, 6:07 PM","Jan 19, 2026, 6:33 PM",Lateral Raise (Dumbbell),,0,failure,25.0,7.0,10.0
+Arms,"Jan 19, 2026, 6:07 PM","Jan 19, 2026, 6:33 PM",Rear Delt Reverse Fly (Machine),,0,failure,65.0,8.0,10.0
+Arms,"Jan 19, 2026, 6:07 PM","Jan 19, 2026, 6:33 PM",Preacher Curl (Barbell),,0,failure,27.0,10.0,10.0
+Arms,"Jan 19, 2026, 6:07 PM","Jan 19, 2026, 6:33 PM",Triceps Pushdown,0.0,0,failure,60.0,12.0,10.0
+Arms,"Jan 19, 2026, 6:07 PM","Jan 19, 2026, 6:33 PM",Triceps Dip,0.0,0,failure,,5.0,10.0
+Legs,"Jan 16, 2026, 6:44 PM","Jan 16, 2026, 7:17 PM",Leg Extension (Machine),0.0,0,failure,80.0,20.0,10.0
+Legs,"Jan 16, 2026, 6:44 PM","Jan 16, 2026, 7:17 PM",Leg Press (Machine),0.0,0,failure,145.0,9.0,10.0
+Legs,"Jan 16, 2026, 6:44 PM","Jan 16, 2026, 7:17 PM",Lying Leg Curl (Machine),,0,failure,70.0,11.0,
+Legs,"Jan 16, 2026, 6:44 PM","Jan 16, 2026, 7:17 PM",Calf Press (Machine),,0,failure,115.0,17.0,10.0
+Chest and Back,"Jan 14, 2026, 6:14 PM","Jan 14, 2026, 6:43 PM",Chest Fly (Machine),0.0,0,failure,65.0,7.0,10.0
+Chest and Back,"Jan 14, 2026, 6:14 PM","Jan 14, 2026, 6:43 PM",Incline Bench Press (Smith Machine),0.0,0,failure,45.0,5.0,10.0
+Chest and Back,"Jan 14, 2026, 6:14 PM","Jan 14, 2026, 6:43 PM",Reverse Grip Lat Pulldown (Cable),,0,failure,70.0,6.0,10.0
+Chest and Back,"Jan 14, 2026, 6:14 PM","Jan 14, 2026, 6:43 PM",Iso-Lateral Low Row,,0,failure,70.0,7.0,10.0
+Leg day reflections and the beginning of something new,"Jan 10, 2026, 6:26 PM","Jan 10, 2026, 6:59 PM",Leg Extension (Machine),0.0,0,failure,80.0,20.0,
+Leg day reflections and the beginning of something new,"Jan 10, 2026, 6:26 PM","Jan 10, 2026, 6:59 PM",Leg Press (Machine),0.0,0,failure,140.0,11.0,
+Leg day reflections and the beginning of something new,"Jan 10, 2026, 6:26 PM","Jan 10, 2026, 6:59 PM",Lying Leg Curl (Machine),,0,failure,70.0,12.0,
+Leg day reflections and the beginning of something new,"Jan 10, 2026, 6:26 PM","Jan 10, 2026, 6:59 PM",Calf Press (Machine),,0,failure,110.0,19.0,
+Arms,"Jan 8, 2026, 5:59 PM","Jan 8, 2026, 6:23 PM",Lateral Raise (Dumbbell),,0,failure,20.0,12.0,10.0
+Arms,"Jan 8, 2026, 5:59 PM","Jan 8, 2026, 6:23 PM",Rear Delt Reverse Fly (Machine),,0,failure,60.0,8.0,10.0
+Arms,"Jan 8, 2026, 5:59 PM","Jan 8, 2026, 6:23 PM",Bicep Curl (Barbell),,0,failure,33.0,7.0,10.0
+Arms,"Jan 8, 2026, 5:59 PM","Jan 8, 2026, 6:23 PM",Triceps Pushdown,0.0,0,failure,50.0,15.0,10.0
+Arms,"Jan 8, 2026, 5:59 PM","Jan 8, 2026, 6:23 PM",Triceps Dip,0.0,0,failure,,5.0,10.0
+Leg day after a few days break,"Jan 6, 2026, 6:06 PM","Jan 6, 2026, 6:43 PM",Leg Extension (Machine),0.0,0,failure,80.0,21.0,10.0
+Leg day after a few days break,"Jan 6, 2026, 6:06 PM","Jan 6, 2026, 6:43 PM",Leg Press (Machine),0.0,0,failure,140.0,10.0,10.0
+Leg day after a few days break,"Jan 6, 2026, 6:06 PM","Jan 6, 2026, 6:43 PM",Lying Leg Curl (Machine),,0,failure,70.0,11.0,10.0
+Leg day after a few days break,"Jan 6, 2026, 6:06 PM","Jan 6, 2026, 6:43 PM",Calf Press (Machine),,0,failure,80.0,20.0,10.0
+Chest and Back,"Jan 1, 2026, 7:11 PM","Jan 1, 2026, 7:40 PM",Chest Fly (Machine),0.0,0,failure,60.0,9.0,10.0
+Chest and Back,"Jan 1, 2026, 7:11 PM","Jan 1, 2026, 7:40 PM",Incline Bench Press (Smith Machine),0.0,0,failure,40.0,10.0,10.0
+Chest and Back,"Jan 1, 2026, 7:11 PM","Jan 1, 2026, 7:40 PM",Reverse Grip Lat Pulldown (Cable),,0,failure,65.0,8.0,10.0
+Chest and Back,"Jan 1, 2026, 7:11 PM","Jan 1, 2026, 7:40 PM",Iso-Lateral Low Row,,0,failure,60.0,10.0,10.0
+Legs again,"Dec 29, 2025, 6:29 PM","Dec 29, 2025, 7:07 PM",Leg Extension (Machine),0.0,0,failure,80.0,19.0,10.0
+Legs again,"Dec 29, 2025, 6:29 PM","Dec 29, 2025, 7:07 PM",Leg Press (Machine),0.0,0,failure,120.0,9.0,10.0
+Legs again,"Dec 29, 2025, 6:29 PM","Dec 29, 2025, 7:07 PM",Lying Leg Curl (Machine),,0,failure,70.0,11.0,10.0
+Legs again,"Dec 29, 2025, 6:29 PM","Dec 29, 2025, 7:07 PM",Calf Press (Machine),,0,failure,80.0,19.0,10.0
+Arms,"Dec 26, 2025, 6:07 PM","Dec 26, 2025, 6:36 PM",Lateral Raise (Dumbbell),,0,failure,20.0,13.0,10.0
+Arms,"Dec 26, 2025, 6:07 PM","Dec 26, 2025, 6:36 PM",Rear Delt Reverse Fly (Machine),,0,failure,55.0,15.0,10.0
+Arms,"Dec 26, 2025, 6:07 PM","Dec 26, 2025, 6:36 PM",Bicep Curl (Barbell),,0,failure,30.0,8.0,10.0
+Arms,"Dec 26, 2025, 6:07 PM","Dec 26, 2025, 6:36 PM",Triceps Pushdown,0.0,0,failure,50.0,15.0,10.0
+Arms,"Dec 26, 2025, 6:07 PM","Dec 26, 2025, 6:36 PM",Triceps Dip,0.0,0,failure,,3.0,10.0
+Legs again,"Dec 24, 2025, 6:27 PM","Dec 24, 2025, 6:59 PM",Leg Extension (Machine),0.0,0,failure,80.0,17.0,10.0
+Legs again,"Dec 24, 2025, 6:27 PM","Dec 24, 2025, 6:59 PM",Squat (Machine),0.0,0,failure,120.0,8.0,10.0
+Legs again,"Dec 24, 2025, 6:27 PM","Dec 24, 2025, 6:59 PM",Lying Leg Curl (Machine),,0,failure,70.0,8.0,10.0
+Legs again,"Dec 24, 2025, 6:27 PM","Dec 24, 2025, 6:59 PM",Calf Press (Machine),,0,failure,70.0,19.0,10.0
+Chest and Back,"Dec 22, 2025, 6:27 PM","Dec 22, 2025, 6:58 PM",Chest Fly (Machine),0.0,0,failure,60.0,8.0,10.0
+Chest and Back,"Dec 22, 2025, 6:27 PM","Dec 22, 2025, 6:58 PM",Bench Press (Smith Machine),0.0,0,failure,50.0,3.0,10.0
+Chest and Back,"Dec 22, 2025, 6:27 PM","Dec 22, 2025, 6:58 PM",Reverse Grip Lat Pulldown (Cable),,0,failure,60.0,7.0,10.0
+Chest and Back,"Dec 22, 2025, 6:27 PM","Dec 22, 2025, 6:58 PM",Iso-Lateral Low Row,,0,failure,55.0,8.0,10.0
+Legs again,"Dec 19, 2025, 5:55 PM","Dec 19, 2025, 6:36 PM",Leg Extension (Machine),0.0,0,failure,80.0,16.0,10.0
+Legs again,"Dec 19, 2025, 5:55 PM","Dec 19, 2025, 6:36 PM",Squat (Machine),0.0,0,failure,110.0,10.0,10.0
+Legs again,"Dec 19, 2025, 5:55 PM","Dec 19, 2025, 6:36 PM",Lying Leg Curl (Machine),,0,failure,60.0,17.0,10.0
+Legs again,"Dec 19, 2025, 5:55 PM","Dec 19, 2025, 6:36 PM",Calf Press (Machine),,0,failure,60.0,25.0,10.0
+Arms,"Dec 17, 2025, 6:01 PM","Dec 17, 2025, 6:34 PM",Lateral Raise (Dumbbell),,0,failure,20.0,12.0,10.0
+Arms,"Dec 17, 2025, 6:01 PM","Dec 17, 2025, 6:34 PM",Rear Delt Reverse Fly (Machine),,0,failure,55.0,13.0,10.0
+Arms,"Dec 17, 2025, 6:01 PM","Dec 17, 2025, 6:34 PM",Bicep Curl (Barbell),,0,failure,30.0,8.0,10.0
+Arms,"Dec 17, 2025, 6:01 PM","Dec 17, 2025, 6:34 PM",Triceps Pushdown,0.0,0,failure,50.0,14.0,10.0
+Arms,"Dec 17, 2025, 6:01 PM","Dec 17, 2025, 6:34 PM",Triceps Dip,0.0,0,failure,,4.0,10.0
+Legs again,"Dec 15, 2025, 6:34 PM","Dec 15, 2025, 6:56 PM",Leg Extension (Machine),0.0,0,failure,80.0,15.0,10.0
+Legs again,"Dec 15, 2025, 6:34 PM","Dec 15, 2025, 6:56 PM",Squat (Machine),0.0,0,failure,90.0,10.0,10.0
+Legs again,"Dec 15, 2025, 6:34 PM","Dec 15, 2025, 6:56 PM",Lying Leg Curl (Machine),,0,failure,65.0,15.0,10.0
+Legs again,"Dec 15, 2025, 6:34 PM","Dec 15, 2025, 6:56 PM",Calf Press (Machine),,0,failure,50.0,25.0,10.0
