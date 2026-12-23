@@ -399,6 +399,10 @@ const server = http.createServer(async (req, res) => {
       return sendJson(res, 403, { error: 'Untrusted host or proxy.' });
     }
     const url = parseRequestUrl(req.url);
+    if (url.pathname === '/favicon.ico' && ['GET', 'HEAD'].includes(req.method)) {
+      res.writeHead(204);
+      return res.end();
+    }
     const writing = url.pathname.startsWith('/api/') && !['GET', 'HEAD', 'OPTIONS'].includes(req.method);
     if (writing && !allowedWrite(req, server.address().port)) {
       req.resume();
